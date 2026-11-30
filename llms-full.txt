@@ -49,14 +49,14 @@ We will continue building Awesome AI4Chip into **the most comprehensive source o
 
 ## Latest
 
-- **2026-11-20** · [MiracleGro / BLOOM](https://arxiv.org/abs/2611.26517) — Iterates BOOM microarchitecture with RTL profiling, synthesis area, and timing feedback, using full SPEC CPU2017 in FireSim plus synthesis frequency to estimate performance.
-- **2026-11-20** · [IHP Open PDK 0.4.0](https://github.com/IHP-GmbH/IHP-Open-PDK/releases/tag/v.0.4.0) — Updates devices, guard rings, parasitic corners, and verification support for SG13G2 and SG13CMOS5L, with mismatch and global-variation model corrections.
-- **2026-11-19** · [Meta-RTL](https://arxiv.org/abs/2611.25891) — Evolves RTL-optimization harnesses under fixed models, EDA flows, and budgets, checking transfer with synthesis, equivalence, and unseen designs.
-- **2026-11-19** · [DVBench](https://github.com/JiaruQian/DVBench) — Evaluates UVM verification stage by stage on 95 tasks; released tasks and container tools still require VCS/URG/UVM and a separately connected simulation/scoring service.
-- **2026-11-19** · [CRAFT](https://arxiv.org/abs/2611.25908) — Grounds analog-sizing reasoning in device tables, operating-point and small-signal solvers, with independent HSPICE validation on commercial 28 nm circuits.
-- **2026-11-18** · [OpenAI Chip Design Results](https://openai.com/index/advancing-chip-design-with-our-models/) — Reports RTL optimization with Synopsys and AMD, including changes adopted in a design sent to manufacturing, while distinguishing silicon validation from RISC-V simulation results.
-- **2026-11-14 (backfill)** · [Execution-Grounded EDA Scripting](https://arxiv.org/abs/2611.19056v2) — CXMT reports production scripting workflows that connect API retrieval and sandbox execution through MCP for PyAether, SKILL, and Tcl; evaluation checks script effects.
-- **2026-11-09 (backfill)** · [Anthropic–Diode Electronics Prototypes](https://www.anthropic.com/research/claude-electronics-design) — Fable 5.2 coordinates PCBs, enclosures, and firmware for three prototypes assembled and tested by Diode engineers; electrical, thermal, and certification validation remains pending.
+- **2026-11-28** · [ChipArc](https://arxiv.org/abs/2611.37679) — Uses deterministic verification to accept or roll back RTL edits, shares verified cross-task experience, and separately evaluates a GCD/RSA physical-optimization flow.
+- **2026-11-27** · [TileLang 0.1.16](https://github.com/tile-ai/tilelang/releases/tag/v0.1.16) — Releases an Ascend 950 PTO backend and VMI vectorization, extending CuTeDSL, parallel compilation, and shared caching for kernel development across hardware.
+- **2026-11-27** · [QiMeng-TheoremV](https://arxiv.org/abs/2611.36857) — Connects RTL to high-level reference models through functional-equivalence proofs using Yosys/RTLIL-to-Lean 4 translation and agent-proposed intermediate models.
+- **2026-11-26** · [SecRTL-Bench](https://github.com/QianPeng369/SecRTL-Bench) — Releases an IP-level security detection, localization, and repair framework with vulnerability and verification packages that separately check functional behavior and security violations.
+- **2026-11-24** · [CPU-Eval](https://github.com/next-edge-ai-ishihara/cpu-eval) — Covers three HDLs with 339 submodule-generation tasks from six RISC-V CPUs, reintegrating candidates and checking execution against reference ISA traces.
+- **2026-11-24** · [Diffusion Language Models on AIMC](https://arxiv.org/abs/2611.32223) — Studies noise resilience from delayed token commitment and denoising budgets; hybrid tests on a 16-chip eFlash cluster run linear matrix operations on-chip and other computation digitally.
+- **2026-11-23** · [ChipAgents × Renesas](https://chipagents.ai/newsroom/chipagents-renesas-ai-native-chip-design) — Announces expanded adoption across Renesas engineering regions using engineering knowledge and physical feedback; PPA-optimized RTL closure and analog design remain next-phase plans.
+- **2026-11-23** · [KernelShift](https://github.com/cmu-l3/kernel-shift) — Releases 99 kernel evaluations and hardware-feedback environments across Arm Neon/SVE/SVE2/SME2, gating speed scores on correctness and exposing difficulties adapting to new matrix instructions.
 
 ## Directory
 
@@ -140,14 +140,14 @@ Scan the code to join the AI4CHIP WeChat group and discuss research and engineer
 # Latest
 
 
-- **2026-11-20** · [MiracleGro / BLOOM](https://arxiv.org/abs/2611.26517) — Iterates BOOM microarchitecture with RTL profiling, synthesis area, and timing feedback, using full SPEC CPU2017 in FireSim plus synthesis frequency to estimate performance.
-- **2026-11-20** · [IHP Open PDK 0.4.0](https://github.com/IHP-GmbH/IHP-Open-PDK/releases/tag/v.0.4.0) — Updates devices, guard rings, parasitic corners, and verification support for SG13G2 and SG13CMOS5L, with mismatch and global-variation model corrections.
-- **2026-11-19** · [Meta-RTL](https://arxiv.org/abs/2611.25891) — Evolves RTL-optimization harnesses under fixed models, EDA flows, and budgets, checking transfer with synthesis, equivalence, and unseen designs.
-- **2026-11-19** · [DVBench](https://github.com/JiaruQian/DVBench) — Evaluates UVM verification stage by stage on 95 tasks; released tasks and container tools still require VCS/URG/UVM and a separately connected simulation/scoring service.
-- **2026-11-19** · [CRAFT](https://arxiv.org/abs/2611.25908) — Grounds analog-sizing reasoning in device tables, operating-point and small-signal solvers, with independent HSPICE validation on commercial 28 nm circuits.
-- **2026-11-18** · [OpenAI Chip Design Results](https://openai.com/index/advancing-chip-design-with-our-models/) — Reports RTL optimization with Synopsys and AMD, including changes adopted in a design sent to manufacturing, while distinguishing silicon validation from RISC-V simulation results.
-- **2026-11-14 (backfill)** · [Execution-Grounded EDA Scripting](https://arxiv.org/abs/2611.19056v2) — CXMT reports production scripting workflows that connect API retrieval and sandbox execution through MCP for PyAether, SKILL, and Tcl; evaluation checks script effects.
-- **2026-11-09 (backfill)** · [Anthropic–Diode Electronics Prototypes](https://www.anthropic.com/research/claude-electronics-design) — Fable 5.2 coordinates PCBs, enclosures, and firmware for three prototypes assembled and tested by Diode engineers; electrical, thermal, and certification validation remains pending.
+- **2026-11-28** · [ChipArc](https://arxiv.org/abs/2611.37679) — Uses deterministic verification to accept or roll back RTL edits, shares verified cross-task experience, and separately evaluates a GCD/RSA physical-optimization flow.
+- **2026-11-27** · [TileLang 0.1.16](https://github.com/tile-ai/tilelang/releases/tag/v0.1.16) — Releases an Ascend 950 PTO backend and VMI vectorization, extending CuTeDSL, parallel compilation, and shared caching for kernel development across hardware.
+- **2026-11-27** · [QiMeng-TheoremV](https://arxiv.org/abs/2611.36857) — Connects RTL to high-level reference models through functional-equivalence proofs using Yosys/RTLIL-to-Lean 4 translation and agent-proposed intermediate models.
+- **2026-11-26** · [SecRTL-Bench](https://github.com/QianPeng369/SecRTL-Bench) — Releases an IP-level security detection, localization, and repair framework with vulnerability and verification packages that separately check functional behavior and security violations.
+- **2026-11-24** · [CPU-Eval](https://github.com/next-edge-ai-ishihara/cpu-eval) — Covers three HDLs with 339 submodule-generation tasks from six RISC-V CPUs, reintegrating candidates and checking execution against reference ISA traces.
+- **2026-11-24** · [Diffusion Language Models on AIMC](https://arxiv.org/abs/2611.32223) — Studies noise resilience from delayed token commitment and denoising budgets; hybrid tests on a 16-chip eFlash cluster run linear matrix operations on-chip and other computation digitally.
+- **2026-11-23** · [ChipAgents × Renesas](https://chipagents.ai/newsroom/chipagents-renesas-ai-native-chip-design) — Announces expanded adoption across Renesas engineering regions using engineering knowledge and physical feedback; PPA-optimized RTL closure and analog design remain next-phase plans.
+- **2026-11-23** · [KernelShift](https://github.com/cmu-l3/kernel-shift) — Releases 99 kernel evaluations and hardware-feedback environments across Arm Neon/SVE/SVE2/SME2, gating speed scores on correctness and exposing difficulties adapting to new matrix instructions.
 
 
 ---
@@ -158,9 +158,10 @@ Scan the code to join the AI4CHIP WeChat group and discuss research and engineer
 ## RTL Generation, Understanding, and Repository Context
 
 - [ChipVerilog](https://github.com/HKUSTGZ-MICS-LYU/ChipVerilog) (2026) — Builds multilevel RTL generation tasks from OpenCores designs, combining module equivalence checks with system-level simulation. [Paper](https://arxiv.org/abs/2607.13079)
+- [CPU-Eval](https://github.com/next-edge-ai-ishihara/cpu-eval) (2026) — Provides 339 SystemVerilog, Chisel, and SpinalHDL submodule-generation tasks from six RISC-V CPUs, integrating candidates into the CPU and checking regression programs against reference ISA traces. [Paper](https://arxiv.org/abs/2611.32405)
 - [NotSoTiny](https://huggingface.co/datasets/HPAI-BSC/NotSoTiny-26-07) (2025) — Builds contextual module-completion tasks from ongoing Tiny Tapeout projects, using formal equivalence checks to address limitations of static benchmarks. [Paper](https://arxiv.org/abs/2512.20823) [Code](https://github.com/HPAI-BSC/TuRTLe)
 - [RTL-BenchMT](https://github.com/hkust-zhiyao/RTL-BenchMT) (2026) — Uses agents and formal verification to identify specification ambiguities, revise problems, and expand RTL generation benchmarks.
-- [RTLLM](https://github.com/hkust-zhiyao/RTLLM) (2023) — Evaluates RTL generation from natural-language specifications, with reference designs, testbenches, and synthesis-quality measurements. [Paper](https://arxiv.org/abs/2308.05345)
+- [RTLLM](https://github.com/hkust-zhiyao/RTLLM) (2023) — Evaluates RTL generation from natural-language specifications, with reference designs, testbenches, and synthesis-quality measurements. [Paper](https://arxiv.org/abs/2308.05345) ChipAgents' November 20 audited revision (backfill) repairs specifications and tests while retaining some weak tests. [Audited revision](https://huggingface.co/datasets/chipagents/RTLLM-verified)
 - [VerilogEval](https://github.com/NVlabs/verilog-eval) (2023) — Evaluates Verilog completion and specification-to-RTL generation, using simulation to check functionality and analyze common failures. [Paper](https://arxiv.org/abs/2309.07544)
 - [Vhdl-RepoBench](https://arxiv.org/abs/2610.05380) (2026) — Preserves VHDL hierarchy and cross-file dependencies to evaluate completion, repository summarization, and specification-to-module generation.
 
@@ -174,6 +175,7 @@ Scan the code to join the AI4CHIP WeChat group and discuss research and engineer
 - [HierSVA](https://arxiv.org/abs/2606.13706) (2026) — Builds reference SVA for hierarchical RTL and separately evaluates provability, vacuity, specification alignment, mutation detection, and coverage. Reproduction requires VC Formal. [Code](https://github.com/HierSVAAnon/HierSVACodeAndArtifacts) [Data](https://huggingface.co/datasets/AnonymousHierSVA/HierSVA)
 - [ICCAD 2026 — Regression Failure Bucketing](https://www.iccad-contest.org/2026/Problems.html) (2026) — Synopsys' verification regression failure-bucketing task, with problem descriptions, test materials, and interim evaluation results.
 - [RTLReviewBench](https://github.com/yasirmahmud/RTLReviewBench) (2026-11-15, backfill) — Tests execution-free RTL review on 114 simulation-validated pairs of correct and buggy Verilog modules, separating missed bugs from false rejections and releasing responses, a harder split, and evaluation code. [Paper](https://arxiv.org/abs/2611.21678)
+- [SecRTL-Bench](https://github.com/QianPeng369/SecRTL-Bench) (2026) — Constructs 413 vulnerability instances from security contracts on real IP, evaluating detection, localization, and repair with functional/security verification packages, an independent evaluator, and dataset downloads. [Paper](https://arxiv.org/abs/2611.35437)
 
 ## PPA Optimization and HLS
 
@@ -185,16 +187,18 @@ Scan the code to join the AI4CHIP WeChat group and discuss research and engineer
 
 ## Netlists and Physical Design
 
+- [ChiProgramBench](https://arxiv.org/abs/2611.31082) (2026) — Tests behavioral reconstruction through pin-level experiments, requiring gate-level netlists built from public cells; hidden cycle-by-cycle checks gate power, delay, and area scoring against the reference.
 - [FloorSet Challenge](https://github.com/IntelLabs/FloorSet/blob/main/iccad2026contest/README.md) (2026) — Intel provides synthetic SoC floorplanning data with design constraints, optimizer templates, and evaluation scripts for comparing data-driven floorplanning methods.
+- [HWRE-Bench](https://arxiv.org/abs/2611.30422) (2026) — Defines five reverse-engineering tracks over layouts, netlists, and protected simulation models, with executable deliverables and a zero-credit copy-the-netlist control; the reported pilot uses four seed tasks.
 - [ICCAD 2025 — Incremental Placement Optimization](https://www.iccad-contest.org/2025/Problems.html) (2025) — NVIDIA's joint gate-sizing, buffer-insertion, and cell-movement task evaluates incremental optimization after detailed placement. [Paper Page](https://research.nvidia.com/labs/electronic-design-automation/publication/lu2025iccad/)
 - [ICCAD 2026 — LLM-Assisted Netlist Exploration and Transformation](https://www.iccad-contest.org/2026/Problems.html) (2026) — Cadence's LLM-assisted netlist exploration and transformation task, with problem descriptions and test materials.
 
 ## Integrated Design Tasks and Long-Running Workflow Evaluation
 
 - [Build-A-Chip-Bench](https://chipagents.ai/research/build-a-chip-bench) (2026) — Evaluates agents from workload specifications to GDS, checking functionality, timing, routing, and DRC before scoring PPA. The live leaderboard is forthcoming.
-- [ChipBench](https://github.com/zhongkaiyu/ChipBench) (2026) — Covers hierarchical Verilog generation, RTL debugging, and generation of Python, SystemC, and CXXRTL reference models. [Paper](https://arxiv.org/abs/2601.21448)
+- [ChipBench](https://github.com/zhongkaiyu/ChipBench) (2026) — Covers hierarchical Verilog generation, RTL debugging, and generation of Python, SystemC, and CXXRTL reference models. [Paper](https://arxiv.org/abs/2601.21448) ChipAgents released an audited revision of 134 Verilog generation/debugging tasks on November 20 (backfill), retaining some weak tests. [Audited revision](https://huggingface.co/datasets/chipagents/ChipBench-verified)
 - [CLOSER-Bench](https://arxiv.org/abs/2607.16632) (2026) — Compares spec-to-RTL, RTL-to-GDS, and spec-to-GDS workflows across 10 experimental tasks, studying budget allocation and cross-stage repair.
-- [CVDP](https://github.com/NVlabs/cvdp_benchmark) (2025) — Engineer-written chip design and verification tasks spanning single modules and repositories, with Docker environments. Some tasks use commercial EDA tools. [Paper](https://arxiv.org/abs/2506.14074) [Data](https://huggingface.co/datasets/nvidia/cvdp-benchmark-dataset)
+- [CVDP](https://github.com/NVlabs/cvdp_benchmark) (2025) — Engineer-written chip design and verification tasks spanning single modules and repositories, with Docker environments. Some tasks use commercial EDA tools. [Paper](https://arxiv.org/abs/2506.14074) [Data](https://huggingface.co/datasets/nvidia/cvdp-benchmark-dataset) ChipAgents released specification/test revisions of the non-commercial subsets on November 20 (backfill); some weak tests remain. [Audit methodology](https://chipagents.ai/research/open-rtl-benchmarks) [Non-agentic revision](https://huggingface.co/datasets/chipagents/cvdp-nonagentic-no-commercial-verified) [Agentic revision](https://huggingface.co/datasets/chipagents/cvdp-agentic-no-commercial-verified) [Heavy revision](https://huggingface.co/datasets/chipagents/cvdp-agentic-heavy-no-commercial-verified)
 
 ## Analog, Mixed-Signal, and Multimodal Evaluation
 
@@ -206,6 +210,7 @@ Scan the code to join the AI4CHIP WeChat group and discuss research and engineer
 - [ICLayout-Bench](https://github.com/lizhangmai/ICLayout-Bench) (2026-11-08; backfill) — Provides 92 public analog-layout tasks across four open PDKs and a 21-task core evaluation, assessing frozen GDS submissions with independent DRC/LVS/PEX and post-layout simulation. [Paper](https://arxiv.org/abs/2611.12982) [Data](https://huggingface.co/datasets/lizhangmai/ICLayout-Bench)
 - [Long-Horizon Analog Design Bench](https://arxiv.org/abs/2609.33356) (2026) — Evaluates analog and mixed-signal agents on long-running SKY130/ngspice design tasks, using schematic-level electrical specifications for acceptance.
 - [NetlistBench](https://arxiv.org/abs/2608.12197) (2026) — Uses deterministic structural oracles to assess SPICE netlist recognition, editing, hierarchy operations, and equivalence judgments.
+- [Razavi-Bench](https://github.com/Arcadia-1/razavi-bench) (2026-11-16, backfill) — Evaluates tool-free analog reasoning on 50 multimodal Razavi questions, with GPT-6 Luna grading against reference answers and rubrics; releases tasks, responses, and scores rather than assessing design sign-off. [Paper](https://arxiv.org/abs/2611.20935)
 
 
 ---
@@ -297,6 +302,7 @@ Scan the code to join the AI4CHIP WeChat group and discuss research and engineer
 
 - [AMD–Meta AI Infrastructure](https://newsroom.amd.com/news/amd-meta-advance-strategic-partnership-power-metas-ai-infrastructure/) (2026) — Reports initial Helios rackscale installation and testing at Meta, workload-specific Instinct co-design, and joint ROCm/PyTorch optimization, distinguishing deployed systems from future hardware plans.
 - [Anthropic–Diode Electronics Prototypes](https://www.anthropic.com/research/claude-electronics-design) (2026-11-09, backfill) — Fable 5.2 coordinates schematics, PCBs, enclosures, firmware, and manufacturing checks for three working prototypes assembled and tested by Diode engineers; electrical, thermal, and certification validation remain pending.
+- [Demystifying the Autoresearch Harness / MLEvolver](https://arxiv.org/abs/2611.28244) (2026-11-21, backfill) — Isolates context and skill management under matched inference budgets, comparing accessible experiment histories, rolling summaries, and deletion of unused lessons on MLE-Bench and KernelBench.
 - [Exploring the Agentic Frontier of Verilog Code Generation](https://arxiv.org/abs/2603.19347) (2026) — Compares prompt structures, tools, and agent wrappers under controlled conditions on CVDP, analyzing failure modes such as tool-output interpretation and crashes.
 - [GPU Kernel Library Issues](https://arxiv.org/abs/2611.09280) (2026) — Manually studies 300 high-quality issues from FlashInfer, FlashAttention, Triton, CUTLASS, DeepGEMM, xFormers, and bitsandbytes, characterizing failures in compilation, runtime environments, and kernel-specialization contracts.
 - [Human-Centered Agentic AI Workflows for RTL Verification](https://resources.sw.siemens.com/en-GB/white-paper-human-centered-agentic-ai-workflows-for-rtl-verification/) — Siemens explains the division of work among engineers, agents, and deterministic tools in RTL verification.
@@ -321,11 +327,13 @@ Scan the code to join the AI4CHIP WeChat group and discuss research and engineer
 
 - [Atik](https://github.com/AhmedZeer/atik) (2026) — An open-source Rocket Chip RoCC accelerator that executes matrix multiplication and streaming online-softmax attention on one shared fixed-point MAC mesh, passes its FireSim cycle-level tests, and separately reports Sky130 layout area. [Paper](https://arxiv.org/abs/2611.09522)
 - [Cross-Domain Matrix Engine](https://arxiv.org/abs/2611.03503) (2026) — Reconfigures a systolic array into a tensor-style reduction per operation so one engine can serve small signal-processing matrices and large DNN matrix multiplications; the structure is checked on a Zynq-7020 FPGA and in ASAP 7 nm synthesis.
+- [EdgeALM](https://arxiv.org/abs/2611.30216) (2026) — Co-designs audio-model quantization, vocabulary pruning, separate convolution/matrix engines, and a coarse-grained ISA with agent-driven recursive optimization, validating audio-to-text and streaming audio inference on Alveo U50.
 - [Etched](https://www.etched.com/) — Co-designs chips, racks, interconnects, and software for large-model inference, with material on low-voltage inference and cluster-level memory.
 - [FIGFLEX](https://arxiv.org/abs/2610.30480) (2026) — Co-designs low-bit mixed-precision quantization and an FP-INT GEMM datapath using radix-4 shift-add and precision-flexible partial-product reduction to turn lower weight precision into computation throughput.
 - [Gemmini](https://github.com/ucb-bar/gemmini) (2019/2021) — A parameterized systolic-array accelerator generator that combines RTL, a RISC-V host, memory systems, and software for full-system DNN evaluation. [Paper](https://arxiv.org/abs/1911.09925)
 - [Jalapeño](https://openai.com/index/jalapeno-first-results/) (2026) — OpenAI's example of co-designing chips, memory, networking, and inference software, also describing the use of AI in hardware design and kernel optimization.
 - [Mutable Inference / LWS](https://arxiv.org/abs/2611.18523) (2026) — Supports inference-time learning by interleaving prediction and weight updates in idle MAC slots, with per-layer weight versions, resumable reductions and dedicated gradient units; results use architectural evaluation and RTL area synthesis.
+- [NAMSI](https://arxiv.org/abs/2611.31986) (2026) — Jointly models number formats, network accuracy, and post-synthesis MAC area-delay product, using topology-aware cost models and reversible lattice search to select inference datapaths.
 - [PENSA](https://arxiv.org/abs/2611.10648) (2026-11-07; backfill) — Implements BitNet b1.58 2B4T inference on AMD Alveo U50 with HBM-fed dual ternary matrix engines and two-stream interleaved scheduling, keeping attention, sequence control and vocabulary projection on the FPGA.
 - [Taalas HC1](https://taalas.com/the-path-to-ubiquitous-ai/) (2026) — Hardwires specific models into silicon; the HC1 demonstration runs Llama 3.1 8B, with official material on its architecture and inference approach.
 - [TranSAGE](https://github.com/sjtu-zhao-lab/TranSAGE) (2026) — Jointly searches Transformer operation clusters, pipelines, and dataflows, then uses graph partitioning and MLIR lowering to generate spatial accelerators; the released implementation is AccelGen. [Paper](https://arxiv.org/abs/2610.32279)
@@ -336,6 +344,7 @@ Scan the code to join the AI4CHIP WeChat group and discuss research and engineer
 - [AccelForge / HWComponents](https://github.com/Accelergy-Project/accelforge) — Carry forward CiMLoop architecture and component models to evaluate mappings, area, energy, and latency for accelerators including compute-in-memory; the original CiMLoop repository is no longer maintained. [Component Models](https://github.com/Accelergy-Project/hwcomponents) [Original CiMLoop Repository](https://github.com/mit-emze/cimloop) [CiMLoop Paper](https://arxiv.org/abs/2405.07259)
 - [CAMP](https://arxiv.org/abs/2611.07707) (2026) — Builds a conflict matrix from architecture, network, and inference context to map LLM weights onto 3D compute-in-memory arrays, then prunes the search with profiling feedback.
 - [CrossSim](https://github.com/sandialabs/cross-sim) — Evaluates how analog crossbar nonidealities, including device errors, drift, noise, and ADC effects, affect algorithm accuracy, with hardware-aware training support.
+- [Diffusion Language Models on AIMC](https://arxiv.org/abs/2611.32223) (2026) — Studies delayed token commitment and denoising budgets under AIMC weight noise using silicon-calibrated simulation and a 16-chip 28 nm eFlash cluster; linear matrix operations run on-chip while remaining computation stays digital.
 - [DNN+NeuroSim](https://github.com/neurosim/NeuroSim) — Combines device, circuit, and DNN models to assess the accuracy, performance, energy, and area of compute-in-memory accelerators.
 - [IBM AIHWKit / AIHWKit-Lightning](https://github.com/IBM/aihwkit) — Models analog compute-in-memory noise and nonidealities in PyTorch, supporting hardware-aware training. [AIHWKit-Lightning](https://github.com/IBM/aihwkit-lightning)
 - [Isobar](https://arxiv.org/abs/2611.08399) (2026) — Simulates analog compute-in-memory decomposition, heterogeneous execution, and interconnect topology, checks cost estimates against silicon measurements and cycle-accurate simulation, and searches weight mappings that affect communication and end-to-end latency.
@@ -356,7 +365,10 @@ Scan the code to join the AI4CHIP WeChat group and discuss research and engineer
 - [CriticNPU](https://github.com/bruno686/CriticNPU) (2026) — Uses an online-calibrated Roofline critic to screen NPU configurations before simulation and diagnose prefill/decode bottlenecks afterward, guiding LLM architecture planning with released NeuSim, search, and experiment tools. [Paper](https://arxiv.org/abs/2611.24733)
 - [Formulaic](https://arxiv.org/abs/2610.39380) (2026) — Uses agents to progressively formulate hardware–software optimization problems, solvers to search, and verification and measurement to check results; studies components separately through GB10 measurements, Ventus simulation, and proof reuse.
 - [IMPACT](https://arxiv.org/abs/2610.39040) (2026) — Combines genetic search and constraint-aware repair for imperfectly factorized accelerator mappings, converting infeasible candidates into feasible mappings for flexible and tightly constrained CIM architectures.
+- [KD-DSE](https://arxiv.org/abs/2611.22411) (2026-11-17, backfill) — Connects architecture-knowledge retrieval, bottleneck diagnosis, and a constrained five-state agent to gem5–McPAT, allocating limited simulations through two-phase exploration; code is planned upon acceptance.
 - [MiracleGro / BLOOM](https://arxiv.org/abs/2611.26517) (2026) — Combines BOOM microarchitectural edits, cycle-level RTL profiling, synthesis area, and critical-path feedback in an agent loop; final validation uses full SPEC CPU2017 in FireSim and Sky130 synthesis frequency to estimate execution-time gains.
+- [MOSAIC](https://arxiv.org/abs/2611.31733) (2026) — Stores evaluation lessons and crosses cache-replacement policies with distinct mechanisms without changing LLM weights, testing transfer on held-out workloads and extending the controller to prefetching.
+- [NEVA](https://arxiv.org/abs/2611.33346) (2026) — Extracts architectural concepts from papers to evolve natural-language microarchitecture specifications, coordinating policies with hardware constraints and diagnostic feedback across held-out single- and multicore workloads.
 - [PaFeDSE](https://arxiv.org/abs/2610.34838) (2026) — Uses Pareto-hit and Pareto-miss feedback to guide out-of-order microarchitecture search and filters persistently low-priority candidates to reduce simulation and candidate-processing overhead.
 
 ## Architecture and Mapping Evaluation
@@ -377,6 +389,7 @@ Scan the code to join the AI4CHIP WeChat group and discuss research and engineer
 
 - [ASTRA-sim](https://github.com/astra-sim/astra-sim) — Jointly simulates distributed AI workload scheduling, collective communication, and compute/memory/network architectures for multilevel system design exploration. [Follow-up Paper](https://arxiv.org/abs/2606.10440)
 - [MLCommons Chakra](https://github.com/mlcommons/chakra) — Represents AI workload computation, memory access, communication, and dependencies as open execution graphs, with trace conversion, generation, and simulation integration tools. [Format and Tool Guide](https://github.com/mlcommons/chakra/blob/main/USER_GUIDE.md) [Updated Paper](https://arxiv.org/abs/2605.11333)
+- [ProtoBridge](https://arxiv.org/abs/2611.30191) (2026) — Models LLM-cluster protocols, contention, and dependencies through operation-to-packet and packet-execution layers over ns-3, validating against H200 NVLink4 and C500 MetaXLink measurements and deriving a fast surrogate.
 
 
 ---
@@ -390,6 +403,7 @@ Scan the code to join the AI4CHIP WeChat group and discuss research and engineer
 - [FlashAttention](https://github.com/Dao-AILab/flash-attention) — Designs exact attention around GPU memory hierarchies and data movement, illustrating joint optimization of algorithms, kernels, and hardware.
 - [Insights into DeepSeek-V3](https://arxiv.org/abs/2505.09343) (2025) — Examines how MLA, MoE, FP8, and network topology shape large-model training and inference requirements for compute, memory, and communication hardware.
 - [Native Sparse Attention](https://arxiv.org/abs/2502.11089) (2025) — Co-designs trainable sparse attention with hardware arithmetic intensity and access patterns, combining token compression, selection, and local windows.
+- [Ternix](https://arxiv.org/abs/2611.36480) (2026) — Distills ternary connections and shared scales online from Qwen3.5-9B, combining compact weight encoding, table-lookup compute, and parallel scheduling for CPU inference with separate quality and x86/Arm speed evaluations.
 
 
 ---
@@ -413,6 +427,7 @@ Scan the code to join the AI4CHIP WeChat group and discuss research and engineer
 - [KernelAudit](https://arxiv.org/abs/2611.15506) (2026-11-11, backfill) — Audits kernel validators against task contracts across semantic correctness, implementation integrity, and measurement integrity, using stress tests, execution traces, and timing checks to expose false acceptance and rejection.
 - [KernelBench](https://github.com/ScalingIntelligence/KernelBench) (2025) — Uses PyTorch tasks to evaluate whether models can generate correct and faster GPU kernels, with execution and measurement tools.
 - [KernelMosaic](https://arxiv.org/abs/2611.14604) (2026) — Builds diverse CUDA tasks from text, reference implementations and mathematical descriptions, producing execution-verified solutions and agent traces to fine-tune Qwen3.5-9B for kernel generation and tool-feedback refinement.
+- [KernelShift](https://github.com/cmu-l3/kernel-shift) (2026) — Builds a 99-kernel evaluation set from real repositories and uses target-hardware feedback across Arm Neon, SVE, SVE2, and SME2, scoring speed against expert implementations only after every workload passes. [Paper](https://arxiv.org/abs/2611.29590)
 - [Kevin-32B](https://cognition.com/blog/kevin-32b) (2025) — Trains CUDA kernel generation and optimization through multi-turn reinforcement learning, enabling iterative code improvement with execution feedback. [Paper](https://arxiv.org/abs/2507.11948) [Model](https://huggingface.co/cognition-ai/Kevin-32B)
 - [LARK](https://arxiv.org/abs/2611.02028) (2026) — Fixes a GPU machine model and operator semantics in Lean 4, then uses agents to prove segment-wise functional and memory equivalence between generated kernels and PyTorch references under exact arithmetic.
 - [MaxKernel](https://arxiv.org/abs/2609.04523) (2026) — Provides human-agent collaboration, autonomous optimization, and graph-search modes for TPU kernels, combining compilation, testing, and hardware profiling. [Code](https://github.com/AI-Hypercomputer/accelerator-agents)
@@ -427,8 +442,9 @@ Scan the code to join the AI4CHIP WeChat group and discuss research and engineer
 - [Arm KleidiAI](https://github.com/ARM-software/kleidiai) — An AI micro-kernel library for Arm CPUs, with architecture-optimized matrix operations and data-packing routines. [Main Repository](https://gitlab.arm.com/kleidi/kleidiai)
 - [DeepEP](https://github.com/deepseek-ai/DeepEP) — Provides high-throughput and low-latency communication paths for MoE expert parallelism, connecting model routing, GPU kernels, and network transport.
 - [oneDNN](https://github.com/uxlfoundation/oneDNN) — Provides optimized deep-learning primitives and hardware-specific kernels; AMD and Intel announced plans to integrate ZenDNN optimizations into oneDNN as a common PyTorch acceleration path for x86 CPUs. [Integration announcement](https://newsroom.amd.com/news/amd-intel-collaborate-simplify-ai-development-on-x86-cpus-pytorch/)
+- [Pudding](https://arxiv.org/abs/2611.30446) (2026) — Makes architecture descriptions drive MLIR compilation, combining tensor bit-slicing, mixed precision, and ILP placement with Boolean equality saturation to retarget different processing-using-DRAM primitives.
 - [TauLang](https://arxiv.org/abs/2611.06079) (2026) — A kernel language and compiler for statically scheduled accelerators that makes issue cycles program parameters and jointly solves tensor placement and cycle scheduling with integer linear programming.
-- [TileLang](https://github.com/tile-ai/tilelang) — Expresses GPU, CPU, and accelerator kernels through tiles to simplify low-level optimization and implementation across hardware backends.
+- [TileLang](https://github.com/tile-ai/tilelang) — Expresses kernels through tiles across hardware backends; v0.1.16 adds Ascend 950 PTO and VMI vectorization, expands CuTeDSL TMA and low-precision matrix operations, and adds process-parallel compilation and shared caching. [v0.1.16](https://github.com/tile-ai/tilelang/releases/tag/v0.1.16)
 - [TLX (Triton Low-Level Extensions)](https://engineering.fb.com/2026/11/10/open-source/tlx-a-hardware-native-gpu-compiler-for-production-ml/) (2026) — Exposes warp-group execution, asynchronous data movement and synchronization in Triton; Meta describes production use in recommendation, inference and LLM pretraining and co-design across models, runtimes and kernels.
 - [Triton](https://github.com/triton-lang/triton) — A language and compiler for high-performance GPU kernels, used as a code-generation target by multiple kernel agents.
 
@@ -445,8 +461,11 @@ AI EDA connects models to chip design and verification through tool use, design 
 - [ACE-RTL](https://github.com/NVlabs/ACE-RTL) (2026) — NVIDIA uses generation, reflection, and coordination roles to maintain iterative context, combining simulation feedback with RTL generation, verification, and repair. [Paper](https://arxiv.org/abs/2602.10218) [Nemotron RTL Case Study](https://developer.nvidia.com/blog/nvidia-nemotron-3-ultra-leads-open-models-on-accuracy-and-efficiency-in-agentic-rtl-coding/)
 - [AHRR](https://github.com/ZijD/AHRR) (2026) — Combines agent-driven HLS with refinement of the compiled RTL to compare how abstraction levels affect hardware design efficiency. [Paper](https://arxiv.org/abs/2609.21157)
 - [AMD Ross](https://github.com/Xilinx/ross-ai-assistant) (2026) — AMD's FPGA/SoC agent skills and examples connect to Vivado through MCP, covering RTL simulation, timing analysis, HLS optimization, and on-board debugging. [MCP and Tool Downloads](https://www.amd.com/en/support/downloads/ross-agentic-ai.html)
+- [Decision-Guided RTL Generation](https://arxiv.org/abs/2611.28667) (2026-11-21, backfill) — Uses a specialized decision model to choose when to generate a testbench, repair, or regenerate RTL, then combines simulation outcomes and model scores to study correctness and inference cost under a fixed candidate budget.
 - [FPGA-GEN](https://arxiv.org/abs/2611.25351) (2026) — Generates, selects, and repairs HLS C with explicit task contracts and bounded tool feedback, admitting candidates through co-simulation, Vivado synthesis and device-fit checks with evidence tied to the same RTL.
 - [HLSClaw](https://github.com/gjskywalker/HLSClaw) (2026) — Turns HLS restructuring and directive search into executable skills orchestrated from synthesis feedback; on real HLS benchmarks it reports a 1.98× geometric-mean latency improvement over ScaleHLS. [Paper](https://arxiv.org/abs/2611.02784)
+- [Kolpona](https://arxiv.org/abs/2611.33973) (2026) — Combines closed-form neuron-weight edits on Qwen3.5-4B and Qwen3.8-27B with testbench selection on fresh tasks and inference-time tool use; edits require no gradient training, and final candidates are selected from specifications and simulations.
+- [Layered Formal Guidance](https://arxiv.org/abs/2611.30766) (2026) — Uses formal properties as an intermediate semantic layer between prose specifications and RTL, combining specification augmentation, property-consistency checks, and counterexample-guided refinement.
 - [LLM Agent-Based Design of RISC-V CPUs with FPGA-in-the-Loop Evaluation](https://arxiv.org/abs/2610.39570) (2026) — Uses Artix-7 on-board measurements to guide human-supervised RISC-V microarchitecture iteration and diagnose long-run performance regressions, with RTL snapshots and case-study records. [Artifacts](https://github.com/kadomoto-lab/llm-cpu-fpga-loop)
 - [MementoHLS](https://github.com/ZD-zhu/MementoHLS) (2026) — Encodes cross-task HLS repair knowledge as executable contracts and uses the current task's failed trajectories to block ineffective edits; on 94 HLS-Eval tasks it reports 58.9% same-candidate simulation-and-synthesis pass@1, against 41.7% for the comparison. [Paper](https://arxiv.org/abs/2611.07324)
 - [Spec2RTL-Agent](https://arxiv.org/abs/2506.13905) (2025) — NVIDIA, Cadence, and Georgia Tech decompose complex specifications into implementation plans, use multiple agents to generate and repair synthesizable C++, and convert it to RTL through HLS.
@@ -454,11 +473,14 @@ AI EDA connects models to chip design and verification through tool use, design 
 ## Verification, Debugging, and Design Data Queries
 
 - [Agentic UVM Testbench Synthesis](https://arxiv.org/abs/2611.16202) (2026) — Generates UVM testbenches from a Verification Manifest of interfaces, protocols and coverage intent, using categorized compiler diagnostics and coverage-gap feedback; reported AMBA bridge studies still include human corrections.
+- [ARGUS](https://arxiv.org/abs/2611.26815) (2026-11-20, backfill) — Extracts block contracts from specifications and SVA, chooses clustered or local coverage triage, generates directed tests with golden scoreboards, and supports unreachable-point exclusions with formal proofs.
 - [Back-to-the-Future (BTTF)](https://arxiv.org/abs/2610.06790) (2026) — Stores simulation waveforms in SQLite so agents can query signals in natural language and correlate them with versioned RTL.
 - [ChipXplore](https://github.com/scale-lab/ChipXplore) (2025) — Organizes PDK libraries and physical design data into SQL and graph databases for natural-language queries and exploration.
 - [GI-RTL-Fuzz](https://arxiv.org/abs/2610.38489) (2026) — Guides LLM RTL generation with BNF grammar coverage and differentially tests Verilator, Icarus Verilog, and ModelSim to locate lint and simulation-output inconsistencies.
 - [GRODE-RTL](https://arxiv.org/abs/2611.25661) (2026) — Extracts a single-clock-stage fan-in cone around a suspect register, maps netlist nodes back to source, and compresses dependencies by hop distance to guide agents repairing non-local RTL faults.
 - [MicroAssert](https://arxiv.org/abs/2611.24872) (2026) — Identifies microarchitectural regions in CPU RTL, generates local and cross-region assertions through structured contracts, and expands verification using formal proofs and coverage feedback.
+- [QiMeng-TheoremV](https://arxiv.org/abs/2611.36857) (2026) — Combines hierarchical Yosys/RTLIL-to-Lean 4 translation with agent-proposed intermediate models, decomposing RTL-to-reference equivalence into lemma chains refined through differential simulation and proof feedback.
+- [RTLDetective](https://arxiv.org/abs/2611.31709) (2026) — Combines RTL dependency graphs and failing waveforms with targeted simulation interventions to localize suspicious logic, generate knowledge-guided repairs, and reuse cached context across iterations.
 - [RTLExplain](https://research.ibm.com/publications/rtlexplain-a-structured-approach-to-rtl-code-summarization-and-question-answering-for-medium-to-large-designs-using-llms--1) (2025) — IBM builds structured knowledge bases for medium-to-large RTL projects, using RAG for code summaries, documentation generation, and design Q&A.
 - [RTLREX](https://arxiv.org/abs/2611.10798) (2026-11-07; backfill) — Recovers high-level RTL from gate-level netlists or truth tables through tool-assisted structural analysis and syntax-cost rewriting, with independent equivalence checks over all inputs.
 - [UCAgent](https://github.com/XS-MLVP/UCAgent) (2026) — Organizes RTL verification through staged checks and a Python verification toolchain, connecting Picker, Toffee, and language models. [Paper](https://arxiv.org/abs/2603.25768)
@@ -481,6 +503,7 @@ AI EDA connects models to chip design and verification through tool use, design 
 
 ## Tool Orchestration, Evaluation, and Cross-Task Memory
 
+- [ChipArc](https://arxiv.org/abs/2611.37679) (2026) — Uses deterministic verifiers to accept or roll back RTL edits and stores verified repairs in bounded cross-task memory; evaluates the workflow on CVDP, ChipBench, and a separate GCD/RSA physical-optimization case.
 - [ChipMEM](https://arxiv.org/abs/2609.27067) (2026) — Stores experience checked by synthesis, simulation, or formal verification as cross-task memory to guide later tool selection and execution.
 - [ChipOmni](https://arxiv.org/abs/2611.13020) (2026-11-09, backfill) — Combines multimodal understanding, dynamic planning, and tool verification to evolve task context across analog circuits, RTL, testbenches, and assertions, with a reported RISC-V specification-to-micro-SoC GDSII case study.
 - [Design Conductor / VerCore](https://arxiv.org/abs/2603.08716) (2026) — Generates RISC-V RTL from specifications, verifies it, and produces GDS using ASAP7 technology models to explore long-running agent design workflows. [Follow-up FPGA Case Study](https://arxiv.org/abs/2605.05170)
@@ -542,7 +565,7 @@ Tools for simulation and debug, synthesis and physical implementation, timing an
 ### AI Chip Design Platforms
 
 - [Agentrys Studio](https://agentrys.ai/solutions) — Provides multi-agent workflow building, EDA tool connections, iterative evaluation, and team deployment.
-- [ChipAgents](https://chipagents.ai/) — An agent platform for chip design and verification that also introduces the Build-A-Chip-Bench long-running workflow evaluation initiative.
+- [ChipAgents](https://chipagents.ai/) — Combines IC-star, engineering knowledge, and physical feedback for digital and analog design/verification; the November 23 announcement expands Renesas adoption across regions, with PPA-optimized RTL closure and analog design planned for the next phase. [Renesas adoption announcement](https://chipagents.ai/newsroom/chipagents-renesas-ai-native-chip-design)
 - [Chipmind](https://www.chipmind.ai/) — Uses engineering context and EDA tools to assist SoC design, integration, and debugging.
 - [ChipNexus NEX](https://docs.chipnexus.ai/) — Formerly Primis AI, a commercial chip design agent framework with command-line, collaboration, and multi-tool orchestration support.
 - [Cognichip](https://www.cognichip.ai/) — An ACI platform for semiconductor design that integrates generation, modification, verification, and optimization into a unified workflow.
@@ -805,22 +828,29 @@ Covers circuit representation and performance prediction, RTL and logic optimiza
 
 - [ASPEN](https://research.nvidia.com/labs/electronic-design-automation/publication/deng2025aspen/) (2025) — Cornell, NVIDIA, and UMD use LLMs to propose and select e-graph rewrite rules, then use PPA feedback to search for functionally equivalent RTL datapaths. [Paper](https://www.csl.cornell.edu/~zhiruz/pdfs/aspen-mlcad2025.pdf)
 - [DiffScope](https://arxiv.org/abs/2611.27035) (2026) — Pairs live candidate-area telemetry with the base RTL's completed synthesis trajectory and uses calibrated lower bounds to stop uncompetitive runs, reducing agent-search evaluation work without training a predictor.
+- [LLM-Assisted RTL Clock Gating](https://arxiv.org/abs/2611.29461) (2026-11-22, backfill) — Targets poorly gated registers under a selected Idle, Typical, or Peak workload; four agents refine RTL, accepting only equivalent edits that reduce post-synthesis power within area and timing constraints.
 - [PRISM](https://arxiv.org/abs/2611.11051) (2026-11-08; backfill) — Learns a pairwise-ranking reward model from synthesis results, allocates Design Compiler calls using uncertainty and candidate diversity, and filters LLM rewrites through compilation and simulation while maintaining a PPA Pareto archive.
+- [RTL–Synthesis Co-Optimization](https://arxiv.org/abs/2611.29582) (2026) — Learns a Gaussian process from regional graph representations and PPA feedback, using Bayesian optimization and an LLM router to choose RTL or synthesis-algorithm edits before integrating regional changes.
 - [SynAct](https://arxiv.org/abs/2608.12751) (2026) — Reads live synthesis reports and tool knowledge to select commands in a feedback loop and optimize timing and PPA.
 
 ## Physical Design Optimization
 
+- [AgentDRC](https://arxiv.org/abs/2611.31876v2) (2026) — Filters irrelevant shapes using multimodal geometry and structured spatial relations, coordinating four agents for DRC repair with geometric and semantic checks; code and tasks are planned for release upon acceptance.
 - [AlphaChip / Circuit Training](https://github.com/google-research/circuit_training) — Uses distributed deep reinforcement learning for chip macro placement, with an open training framework and checkpoints.
 - [C3PO](https://research.nvidia.com/labs/electronic-design-automation/publication/lu2026aspdac/) (2026) — NVIDIA jointly optimizes timing, routability, and wirelength with GPU-based differentiable optimization, adjusting objective weights during placement iterations. [Paper](https://hhsiao30.github.io/papers/yichen_apsdac26__Camera_Ready_eXpress.pdf)
 - [CROP](https://arxiv.org/abs/2507.02128) (2025) — Duke and Synopsys turn hierarchical RTL summaries into design vectors, retrieve parameter settings from similar circuits, and use RAG and LLMs to guide EDA flow tuning.
 - [CU-3D](https://arxiv.org/abs/2611.11475) (2026) — Builds a commercial-EDA RTL-to-GDS flow for face-to-face hybrid-bonded 3D ICs using an ASAP7 model, jointly allocating data, clock and power bond sites across partitioning, placement, CTS and routing.
+- [DiversePlace](https://github.com/William030422/NIPS2026-DiversePlace) (2026) — Combines expanding-horizon PPO with quality-gated diversity rewards to retain multiple HPWL-competitive macro placements for downstream selection, releasing ISPD2005 training configurations and implementation. [Paper](https://arxiv.org/abs/2611.34472)
 - [DREAMPlace](https://github.com/limbo018/DREAMPlace) — Uses deep learning frameworks and GPUs to accelerate global and detailed placement, providing infrastructure for learning-based physical design.
 - [E-Layout](https://arxiv.org/abs/2610.26432) (2026) — Combines e-graph equality saturation, graph retrieval-augmented generation, and RL with design-level timing feedback to jointly select post-placement subcircuit logic and physical realizations.
 - [EGGPlacer](https://arxiv.org/abs/2610.33099) (2026) — Guides macro placement during reverse diffusion with analytical-placement and differentiable thermal feedback, accounting for standard-cell distribution, full-netlist wirelength, and temperature.
 - [Flow-Matching Global Routing](https://arxiv.org/abs/2611.02304) (2026-11-02; backfill) — Predicts global routing cost maps with flow matching and guides constrained A* to connect multi-pin nets, studying wirelength, vias, congestion constraints and generalization across problem sizes.
+- [GRADPlace](https://arxiv.org/abs/2611.27287) (2026-11-20, backfill) — Represents probability-weighted routes as segments that move with cells, propagating an electrostatic routing objective back to cell coordinates to improve routability using routing feedback.
 - [LEGO-Size](https://research.nvidia.com/labs/electronic-design-automation/publication/lu2025ispd/) (2025) — NVIDIA pretrains a specialized Transformer on library-cell sequences with self-supervision, follows with supervised learning, and uses GPU-based differentiable timing analysis to optimize gate sizes. [Paper](https://research.nvidia.com/labs/electronic-design-automation/papers/yichen_LEGO_ispd25.pdf)
 - [OpenROAD AutoTuner](https://github.com/The-OpenROAD-Project/OpenROAD-flow-scripts/tree/master/tools/AutoTuner) — Tunes RTL-to-GDS flow parameters through distributed hyperparameter search and collects PPA metrics.
+- [PILOT-Agent](https://arxiv.org/abs/2611.37032) (2026) — Searches physical-design configuration prefixes with phase-aware Monte Carlo trees, combining LLM proposals, surrogate screening, and a Pareto archive to allocate full-flow runs to clean, feasible solutions.
 - [qLevelPlace](https://arxiv.org/abs/2611.04019) (2026) — Places RSFQ logic gates and splitters in separate stages and penalizes long interconnects with a timing-aware quadratic cost; on benchmark circuits it reports 2.65× clock frequency and 51% less area than qPlace on average.
+- [Reverse Seam-Carving](https://github.com/ABKGroup/ReverseSeamcarving) (2026-11-21, backfill) — Preconditions placement with core-spanning low-density seams at fixed die area and utilization, calibrating SeamGain from one reference run and evaluating routed wirelength with OpenROAD/ASAP7. [Paper](https://arxiv.org/abs/2611.28511)
 - [TAPCO-G](https://arxiv.org/abs/2611.13931) (2026) — Uses an outer agent to tune or rewrite timing-repair policies, with an inner STA-anchored graph model and staged power estimates screening candidates before physical-design trials optimize post-placement power and timing.
 
 ## Analog Circuit Design
@@ -856,14 +886,14 @@ Covers circuit representation and performance prediction, RTL and logic optimiza
 
 ## Latest
 
-- **2026-11-20** · [MiracleGro / BLOOM](https://arxiv.org/abs/2611.26517) — 以 RTL profiling、综合面积和时序反馈迭代 BOOM 微架构，用 FireSim 跑完整 SPEC CPU2017，并结合综合频率估计性能。
-- **2026-11-20** · [IHP Open PDK 0.4.0](https://github.com/IHP-GmbH/IHP-Open-PDK/releases/tag/v.0.4.0) — 更新 SG13G2 与 SG13CMOS5L 的器件、guard-ring、寄生角和验证支持，修正失配与全局变化模型。
-- **2026-11-19** · [Meta-RTL](https://arxiv.org/abs/2611.25891) — 在固定模型、EDA 流程和预算下演化 RTL 优化 harness，用综合、等价检查和未见设计检验策略迁移。
-- **2026-11-19** · [DVBench](https://github.com/JiaruQian/DVBench) — 以 95 项任务分阶段评测 UVM 验证；公开任务和容器工具，运行仍需 VCS/URG/UVM 及自行接入的仿真评分服务。
-- **2026-11-19** · [CRAFT](https://arxiv.org/abs/2611.25908) — 用器件查找表、工作点与小信号求解支撑模拟尺寸推理，并以独立 HSPICE 仿真验收商业 28 nm 电路。
-- **2026-11-18** · [OpenAI Chip Design Results](https://openai.com/index/advancing-chip-design-with-our-models/) — 报告与 Synopsys、AMD 的 RTL 优化实践，部分改动已纳入送厂设计；同时区分硅后验证与 RISC-V 仿真结果。
-- **2026-11-14（补录）** · [Execution-Grounded EDA Scripting](https://arxiv.org/abs/2611.19056v2) — 长鑫存储报告 MCP 连接 API 检索与沙箱执行的脚本生产实践，覆盖 PyAether、SKILL 和 Tcl；评测检查脚本效果。
-- **2026-11-09（补录）** · [Anthropic–Diode Electronics Prototypes](https://www.anthropic.com/research/claude-electronics-design) — Fable 5.2 协调 PCB、外壳与固件，Diode 工程师组装测试三款原型；电气、热及认证验证仍待完成。
+- **2026-11-28** · [ChipArc](https://arxiv.org/abs/2611.37679) — 以确定性验证器接受或回退 RTL 修改，将已验证经验写入跨任务记忆，并单独验证 GCD/RSA 物理优化流程。
+- **2026-11-27** · [TileLang 0.1.16](https://github.com/tile-ai/tilelang/releases/tag/v0.1.16) — 正式发布 Ascend 950 PTO 后端与 VMI 向量化，扩展 CuTeDSL、并行编译和共享缓存，支持跨硬件 kernel 开发。
+- **2026-11-27** · [QiMeng-TheoremV](https://arxiv.org/abs/2611.36857) — 用 Yosys/RTLIL 到 Lean 4 的翻译和 agent 提出的中间模型，连接 RTL 与高层参考的功能等价证明。
+- **2026-11-26** · [SecRTL-Bench](https://github.com/QianPeng369/SecRTL-Bench) — 公开 IP 级安全检测、定位与修复框架，提供漏洞实例及功能/安全验证包，分别检查修复是否可运行和是否消除安全违例。
+- **2026-11-24** · [CPU-Eval](https://github.com/next-edge-ai-ishihara/cpu-eval) — 以六款 RISC-V CPU 的 339 项子模块生成任务覆盖三种 HDL，将候选装回 CPU 并对照 ISA 参考轨迹。
+- **2026-11-24** · [Diffusion Language Models on AIMC](https://arxiv.org/abs/2611.32223) — 研究延迟 token 确认与去噪预算的抗噪性；16 芯片 eFlash 集群混合测试把线性矩阵运算放在芯片、其余计算留在数字域。
+- **2026-11-23** · [ChipAgents × Renesas](https://chipagents.ai/newsroom/chipagents-renesas-ai-native-chip-design) — 宣布瑞萨在多地区工程团队扩大采用，结合工程知识和物理反馈推进设计验证；PPA 优化 RTL 收敛与模拟设计仍为下一阶段计划。
+- **2026-11-23** · [KernelShift](https://github.com/cmu-l3/kernel-shift) — 公开跨 Arm Neon/SVE/SVE2/SME2 的 99 项 kernel 评测与硬件反馈环境，要求正确性通过后再计速度，并揭示新矩阵指令适配难点。
 
 ## 目录
 
@@ -947,14 +977,14 @@ Covers circuit representation and performance prediction, RTL and logic optimiza
 # Latest
 
 
-- **2026-11-20** · [MiracleGro / BLOOM](https://arxiv.org/abs/2611.26517) — 以 RTL profiling、综合面积和时序反馈迭代 BOOM 微架构，用 FireSim 跑完整 SPEC CPU2017，并结合综合频率估计性能。
-- **2026-11-20** · [IHP Open PDK 0.4.0](https://github.com/IHP-GmbH/IHP-Open-PDK/releases/tag/v.0.4.0) — 更新 SG13G2 与 SG13CMOS5L 的器件、guard-ring、寄生角和验证支持，修正失配与全局变化模型。
-- **2026-11-19** · [Meta-RTL](https://arxiv.org/abs/2611.25891) — 在固定模型、EDA 流程和预算下演化 RTL 优化 harness，用综合、等价检查和未见设计检验策略迁移。
-- **2026-11-19** · [DVBench](https://github.com/JiaruQian/DVBench) — 以 95 项任务分阶段评测 UVM 验证；公开任务和容器工具，运行仍需 VCS/URG/UVM 及自行接入的仿真评分服务。
-- **2026-11-19** · [CRAFT](https://arxiv.org/abs/2611.25908) — 用器件查找表、工作点与小信号求解支撑模拟尺寸推理，并以独立 HSPICE 仿真验收商业 28 nm 电路。
-- **2026-11-18** · [OpenAI Chip Design Results](https://openai.com/index/advancing-chip-design-with-our-models/) — 报告与 Synopsys、AMD 的 RTL 优化实践，部分改动已纳入送厂设计；同时区分硅后验证与 RISC-V 仿真结果。
-- **2026-11-14（补录）** · [Execution-Grounded EDA Scripting](https://arxiv.org/abs/2611.19056v2) — 长鑫存储报告 MCP 连接 API 检索与沙箱执行的脚本生产实践，覆盖 PyAether、SKILL 和 Tcl；评测检查脚本效果。
-- **2026-11-09（补录）** · [Anthropic–Diode Electronics Prototypes](https://www.anthropic.com/research/claude-electronics-design) — Fable 5.2 协调 PCB、外壳与固件，Diode 工程师组装测试三款原型；电气、热及认证验证仍待完成。
+- **2026-11-28** · [ChipArc](https://arxiv.org/abs/2611.37679) — 以确定性验证器接受或回退 RTL 修改，将已验证经验写入跨任务记忆，并单独验证 GCD/RSA 物理优化流程。
+- **2026-11-27** · [TileLang 0.1.16](https://github.com/tile-ai/tilelang/releases/tag/v0.1.16) — 正式发布 Ascend 950 PTO 后端与 VMI 向量化，扩展 CuTeDSL、并行编译和共享缓存，支持跨硬件 kernel 开发。
+- **2026-11-27** · [QiMeng-TheoremV](https://arxiv.org/abs/2611.36857) — 用 Yosys/RTLIL 到 Lean 4 的翻译和 agent 提出的中间模型，连接 RTL 与高层参考的功能等价证明。
+- **2026-11-26** · [SecRTL-Bench](https://github.com/QianPeng369/SecRTL-Bench) — 公开 IP 级安全检测、定位与修复框架，提供漏洞实例及功能/安全验证包，分别检查修复是否可运行和是否消除安全违例。
+- **2026-11-24** · [CPU-Eval](https://github.com/next-edge-ai-ishihara/cpu-eval) — 以六款 RISC-V CPU 的 339 项子模块生成任务覆盖三种 HDL，将候选装回 CPU 并对照 ISA 参考轨迹。
+- **2026-11-24** · [Diffusion Language Models on AIMC](https://arxiv.org/abs/2611.32223) — 研究延迟 token 确认与去噪预算的抗噪性；16 芯片 eFlash 集群混合测试把线性矩阵运算放在芯片、其余计算留在数字域。
+- **2026-11-23** · [ChipAgents × Renesas](https://chipagents.ai/newsroom/chipagents-renesas-ai-native-chip-design) — 宣布瑞萨在多地区工程团队扩大采用，结合工程知识和物理反馈推进设计验证；PPA 优化 RTL 收敛与模拟设计仍为下一阶段计划。
+- **2026-11-23** · [KernelShift](https://github.com/cmu-l3/kernel-shift) — 公开跨 Arm Neon/SVE/SVE2/SME2 的 99 项 kernel 评测与硬件反馈环境，要求正确性通过后再计速度，并揭示新矩阵指令适配难点。
 
 
 ---
@@ -965,9 +995,10 @@ Covers circuit representation and performance prediction, RTL and logic optimiza
 ## RTL 生成、理解与仓库上下文
 
 - [ChipVerilog](https://github.com/HKUSTGZ-MICS-LYU/ChipVerilog)（2026） — 从 OpenCores 设计构建多层次 RTL 生成任务，结合模块等价检查与系统级仿真。 [论文](https://arxiv.org/abs/2607.13079)
+- [CPU-Eval](https://github.com/next-edge-ai-ishihara/cpu-eval)（2026） — 从六款 RISC-V CPU 构建 339 项 SystemVerilog、Chisel 与 SpinalHDL 子模块生成任务，将候选集成回 CPU，以回归程序和 ISA 参考轨迹验收。 [论文](https://arxiv.org/abs/2611.32405)
 - [NotSoTiny](https://huggingface.co/datasets/HPAI-BSC/NotSoTiny-26-07)（2025） — 随 Tiny Tapeout 项目更新构建带上下文的模块补全任务，使用形式等价检查降低静态基准局限。 [论文](https://arxiv.org/abs/2512.20823) [代码](https://github.com/HPAI-BSC/TuRTLe)
 - [RTL-BenchMT](https://github.com/hkust-zhiyao/RTL-BenchMT)（2026） — 用 agent 与形式验证引导识别规格歧义、修订问题并扩展 RTL 生成 benchmark。
-- [RTLLM](https://github.com/hkust-zhiyao/RTLLM)（2023） — 从自然语言规格生成 RTL，配套参考设计、testbench 和综合质量评测。 [论文](https://arxiv.org/abs/2308.05345)
+- [RTLLM](https://github.com/hkust-zhiyao/RTLLM)（2023） — 从自然语言规格生成 RTL，配套参考设计、testbench 和综合质量评测。 [论文](https://arxiv.org/abs/2308.05345) ChipAgents 的 11 月 20 日审核修订集（补录）补充规格与测试，仍保留部分弱测试。 [审核修订集](https://huggingface.co/datasets/chipagents/RTLLM-verified)
 - [VerilogEval](https://github.com/NVlabs/verilog-eval)（2023） — 提供 Verilog 代码补全与 spec-to-RTL 评测，用仿真验证生成功能并分析常见失败。 [论文](https://arxiv.org/abs/2309.07544)
 - [Vhdl-RepoBench](https://arxiv.org/abs/2610.05380)（2026） — 保留 VHDL 跨文件层次和依赖，评测补全、仓库摘要及规格到模块生成。
 
@@ -981,6 +1012,7 @@ Covers circuit representation and performance prediction, RTL and logic optimiza
 - [HierSVA](https://arxiv.org/abs/2606.13706)（2026） — 为层次 RTL 构建参考 SVA，分别评估可证明性、空泛性、规格一致性、突变检测与覆盖率。 重跑需要 VC Formal。 [代码](https://github.com/HierSVAAnon/HierSVACodeAndArtifacts) [数据](https://huggingface.co/datasets/AnonymousHierSVA/HierSVA)
 - [ICCAD 2026 — Regression Failure Bucketing](https://www.iccad-contest.org/2026/Problems.html)（2026） — Synopsys 提供的验证回归失败归类任务，附题目说明、测试材料与阶段评测结果。
 - [RTLReviewBench](https://github.com/yasirmahmud/RTLReviewBench)（2026-11-15，补录） — 用 114 对经仿真确认的正确与错误 Verilog 模块评测无执行代码审查，分别统计漏报与误拒，并公开模型响应、困难划分和评测代码。 [论文](https://arxiv.org/abs/2611.21678)
+- [SecRTL-Bench](https://github.com/QianPeng369/SecRTL-Bench)（2026） — 以真实 IP 的安全契约构建 413 项漏洞实例，分别评测检测、定位和修复，并提供功能与安全验证包、独立评分器及数据下载入口。 [论文](https://arxiv.org/abs/2611.35437)
 
 ## PPA 优化与 HLS
 
@@ -992,16 +1024,18 @@ Covers circuit representation and performance prediction, RTL and logic optimiza
 
 ## 网表与物理设计
 
+- [ChiProgramBench](https://arxiv.org/abs/2611.31082)（2026） — 以引脚级实验恢复电路行为，要求 agent 提交公共库单元组成的门级网表；隐藏用例逐周期检查，全功能通过后才计相对参考的功耗、延迟和面积。
 - [FloorSet Challenge](https://github.com/IntelLabs/FloorSet/blob/main/iccad2026contest/README.md)（2026） — Intel 提供带设计约束的合成 SoC floorplanning 数据、优化器模板与评测脚本，用于比较数据驱动的布局规划方法。
+- [HWRE-Bench](https://arxiv.org/abs/2611.30422)（2026） — 围绕版图、网表和受保护仿真模型设计五类逆向工程任务，以可执行交付物及复制网表零分对照区分行为复现与结构理解；当前报告为四项种子任务的试点。
 - [ICCAD 2025 — Incremental Placement Optimization](https://www.iccad-contest.org/2025/Problems.html)（2025） — NVIDIA 提供门尺寸调整、缓冲插入和单元移动的联合任务，评测详细布局后的增量优化。 [论文页](https://research.nvidia.com/labs/electronic-design-automation/publication/lu2025iccad/)
 - [ICCAD 2026 — LLM-Assisted Netlist Exploration and Transformation](https://www.iccad-contest.org/2026/Problems.html)（2026） — Cadence 提供的 LLM 辅助网表探索与变换任务，附题目说明和测试材料。
 
 ## 综合设计任务与长流程评测
 
 - [Build-A-Chip-Bench](https://chipagents.ai/research/build-a-chip-bench)（2026） — 评测 agent 从工作负载规格完成 GDS 的能力，检查功能、时序、布线和 DRC，再按 PPA 评分。 实时榜单待上线。
-- [ChipBench](https://github.com/zhongkaiyu/ChipBench)（2026） — 覆盖层次化 Verilog 生成、RTL 调试及 Python/SystemC/CXXRTL 参考模型生成。 [论文](https://arxiv.org/abs/2601.21448)
+- [ChipBench](https://github.com/zhongkaiyu/ChipBench)（2026） — 覆盖层次化 Verilog 生成、RTL 调试及 Python/SystemC/CXXRTL 参考模型生成。 [论文](https://arxiv.org/abs/2601.21448) ChipAgents 于 11 月 20 日公开 134 项 Verilog 生成与调试任务的审核修订集（补录），部分弱测试仍保留。 [审核修订集](https://huggingface.co/datasets/chipagents/ChipBench-verified)
 - [CLOSER-Bench](https://arxiv.org/abs/2607.16632)（2026） — 以 10 项试验任务比较 spec-to-RTL、RTL-to-GDS 和 spec-to-GDS 流程，研究预算分配与跨阶段修复。
-- [CVDP](https://github.com/NVlabs/cvdp_benchmark)（2025） — 由工程师编写芯片设计与验证任务，涵盖单模块和仓库级工作，并提供 Docker 运行环境。 部分任务使用商业 EDA 工具。 [论文](https://arxiv.org/abs/2506.14074) [数据](https://huggingface.co/datasets/nvidia/cvdp-benchmark-dataset)
+- [CVDP](https://github.com/NVlabs/cvdp_benchmark)（2025） — 由工程师编写芯片设计与验证任务，涵盖单模块和仓库级工作，并提供 Docker 运行环境。 部分任务使用商业 EDA 工具。 [论文](https://arxiv.org/abs/2506.14074) [数据](https://huggingface.co/datasets/nvidia/cvdp-benchmark-dataset) ChipAgents 于 11 月 20 日发布无商业工具子集的规格/测试修订（补录），部分弱测试仍保留。 [审核方法](https://chipagents.ai/research/open-rtl-benchmarks) [Non-agentic 修订集](https://huggingface.co/datasets/chipagents/cvdp-nonagentic-no-commercial-verified) [Agentic 修订集](https://huggingface.co/datasets/chipagents/cvdp-agentic-no-commercial-verified) [Heavy 修订集](https://huggingface.co/datasets/chipagents/cvdp-agentic-heavy-no-commercial-verified)
 
 ## 模拟、混合信号与多模态
 
@@ -1013,6 +1047,7 @@ Covers circuit representation and performance prediction, RTL and logic optimiza
 - [ICLayout-Bench](https://github.com/lizhangmai/ICLayout-Bench)（2026-11-08，补录） — 公开集含 4 个开放 PDK 的 92 项模拟版图任务及 21 项核心评测，通过冻结 GDS、独立 DRC/LVS/PEX 与版图后仿真评估提交。 [论文](https://arxiv.org/abs/2611.12982) [数据](https://huggingface.co/datasets/lizhangmai/ICLayout-Bench)
 - [Long-Horizon Analog Design Bench](https://arxiv.org/abs/2609.33356)（2026） — 以 SKY130/ngspice 下的长时设计任务评估模拟/混合信号 agent，验收范围是原理图级电气指标。
 - [NetlistBench](https://arxiv.org/abs/2608.12197)（2026） — 以确定性结构 oracle 检验 SPICE 网表识别、编辑、层次操作及等价判断。
+- [Razavi-Bench](https://github.com/Arcadia-1/razavi-bench)（2026-11-16，补录） — 用 Razavi 的 50 道多模态模拟电路题评测无工具分析，由 GPT-6 Luna 按参考答案和量规评分，公开题目、模型答案及评分；考察电路推理而非设计签核。 [论文](https://arxiv.org/abs/2611.20935)
 
 
 ---
@@ -1104,6 +1139,7 @@ Covers circuit representation and performance prediction, RTL and logic optimiza
 
 - [AMD–Meta AI Infrastructure](https://newsroom.amd.com/news/amd-meta-advance-strategic-partnership-power-metas-ai-infrastructure/)（2026） — 披露 Meta 初始 Helios 机架系统的安装与测试、面向其工作负载的 Instinct 协同设计及 ROCm/PyTorch 优化，并区分现有部署与后续硬件计划。
 - [Anthropic–Diode Electronics Prototypes](https://www.anthropic.com/research/claude-electronics-design)（2026-11-09，补录） — Fable 5.2 联合处理原理图、PCB、外壳、固件和制造检查，由 Diode 工程师组装测试三款可工作的原型；案例尚未经过电气、热及认证验证。
+- [Demystifying the Autoresearch Harness / MLEvolver](https://arxiv.org/abs/2611.28244)（2026-11-21，补录） — 在共享推理预算下拆解上下文与 skill 管理，比较保留可访问的历史实验、滚动摘要及删除无用经验对 MLE-Bench 和 KernelBench 的作用。
 - [Exploring the Agentic Frontier of Verilog Code Generation](https://arxiv.org/abs/2603.19347)（2026） — 在 CVDP 上受控比较提示结构、工具与 agent 封装，分析工具解读和崩溃等失败模式。
 - [GPU Kernel Library Issues](https://arxiv.org/abs/2611.09280)（2026） — 手工分析 FlashInfer、FlashAttention、Triton、CUTLASS、DeepGEMM、xFormers 和 bitsandbytes 的 300 个高质量 issue，归纳编译构建、运行环境和 kernel 特化约束上的失效模式。
 - [Human-Centered Agentic AI Workflows for RTL Verification](https://resources.sw.siemens.com/en-GB/white-paper-human-centered-agentic-ai-workflows-for-rtl-verification/) — Siemens 对 RTL 验证中工程师、agent 与确定性工具分工的说明。
@@ -1128,11 +1164,13 @@ Covers circuit representation and performance prediction, RTL and logic optimiza
 
 - [Atik](https://github.com/AhmedZeer/atik)（2026） — 开源 Rocket Chip RoCC 加速器，用共享定点 MAC mesh 执行矩阵乘和流式在线 softmax 注意力，在 FireSim 周期仿真中通过其基准测试，并单独报告 Sky130 版图面积。 [论文](https://arxiv.org/abs/2611.09522)
 - [Cross-Domain Matrix Engine](https://arxiv.org/abs/2611.03503)（2026） — 让脉动阵列按操作重构为张量式归约，兼顾小规模信号处理矩阵和大规模 DNN 矩阵乘；结构在 Zynq-7020 FPGA 与 ASAP 7 nm 综合中验证。
+- [EdgeALM](https://arxiv.org/abs/2611.30216)（2026） — 联合音频语言模型量化、词表裁剪、卷积/矩阵计算分离和粗粒度 ISA，以 agent 递归优化软硬件，并在 Alveo U50 上验证音频到文本及流式音频推理。
 - [Etched](https://www.etched.com/) — 围绕大模型推理协同设计芯片、机架、互联和软件，介绍低电压推理与集群级内存方案。
 - [FIGFLEX](https://arxiv.org/abs/2610.30480)（2026） — 联合设计低比特混合精度量化与 FP-INT GEMM 数据通路，通过 radix-4 移位加法和按精度调整的部分积归约，把权重位宽降低转成计算吞吐收益。
 - [Gemmini](https://github.com/ucb-bar/gemmini)（2019/2021） — 可参数化脉动阵列加速器生成器，将 RTL、RISC-V 主机、内存系统及软件栈联合用于 DNN 全系统评估。 [论文](https://arxiv.org/abs/1911.09925)
 - [Jalapeño](https://openai.com/index/jalapeno-first-results/)（2026） — OpenAI 的芯片、内存、网络和推理软件协同设计案例，同时介绍 AI 在硬件设计与 kernel 优化中的使用。
 - [Mutable Inference / LWS](https://arxiv.org/abs/2611.18523)（2026） — 面向推理期学习，利用空闲 MAC 时隙交错执行预测与权重更新，通过分层权重版本、可恢复归约和专用梯度单元设计 NPU；结果来自架构评估与 RTL 面积综合。
+- [NAMSI](https://arxiv.org/abs/2611.31986)（2026） — 联合建模数值格式、网络精度与综合后 MAC 面积延迟积，通过拓扑感知代价模型和可逆格搜索选择神经网络推理数据通路。
 - [PENSA](https://arxiv.org/abs/2611.10648)（2026-11-07，补录） — 在 AMD Alveo U50 上用 HBM 供给的双三值矩阵引擎及双流交错流水线实现 BitNet b1.58 2B4T 推理，将注意力、序列控制和词表投影保留在 FPGA。
 - [Taalas HC1](https://taalas.com/the-path-to-ubiquitous-ai/)（2026） — 将特定模型直接固化进硅芯片；HC1 技术演示运行 Llama 3.1 8B，官方介绍其架构和推理方式。
 - [TranSAGE](https://github.com/sjtu-zhao-lab/TranSAGE)（2026） — 联合搜索 Transformer 算子聚合、流水线与数据流，通过图划分和 MLIR lowering 自动生成空间加速器；公开实现名为 AccelGen。 [论文](https://arxiv.org/abs/2610.32279)
@@ -1143,6 +1181,7 @@ Covers circuit representation and performance prediction, RTL and logic optimiza
 - [AccelForge / HWComponents](https://github.com/Accelergy-Project/accelforge) — 承接 CiMLoop 的架构与组件模型，联合评估存算一体等加速器的映射、面积、能耗和时延；CiMLoop 原仓库已停止维护。 [组件模型](https://github.com/Accelergy-Project/hwcomponents) [CiMLoop 原仓库](https://github.com/mit-emze/cimloop) [CiMLoop 论文](https://arxiv.org/abs/2405.07259)
 - [CAMP](https://arxiv.org/abs/2611.07707)（2026） — 按架构、网络和推理上下文建立冲突矩阵，为 3D 存算阵列安排 LLM 权重映射，并用 profiling 反馈收窄搜索。
 - [CrossSim](https://github.com/sandialabs/cross-sim) — 评估模拟交叉阵列的器件误差、漂移、噪声和 ADC 等非理想性对算法精度的影响，支持硬件感知训练。
+- [Diffusion Language Models on AIMC](https://arxiv.org/abs/2611.32223)（2026） — 研究延迟 token 确认和去噪步数对存算权重噪声的鲁棒性，在硅测量校准仿真及 16 芯片 28 nm eFlash 集群验证；板上执行线性矩阵运算，其余计算在数字域完成。
 - [DNN+NeuroSim](https://github.com/neurosim/NeuroSim) — 将器件、电路与 DNN 计算结合建模，用于存算一体加速器的精度、性能、能耗和面积评估。
 - [IBM AIHWKit / AIHWKit-Lightning](https://github.com/IBM/aihwkit) — 在 PyTorch 中建模模拟存算一体硬件的噪声和非理想性，支持硬件感知训练。 [AIHWKit-Lightning](https://github.com/IBM/aihwkit-lightning)
 - [Isobar](https://arxiv.org/abs/2611.08399)（2026） — 仿真模拟存算的分解、异构执行和互连拓扑，用硅测量与周期级仿真校验代价，再搜索影响通信和端到端延迟的权重映射。
@@ -1163,7 +1202,10 @@ Covers circuit representation and performance prediction, RTL and logic optimiza
 - [CriticNPU](https://github.com/bruno686/CriticNPU)（2026） — 用在线校准的 Roofline critic 在仿真前筛选 NPU 配置、在仿真后解释 prefill/decode 瓶颈，再指导 LLM 架构规划；公开 NeuSim、搜索实现与实验工具。 [论文](https://arxiv.org/abs/2611.24733)
 - [Formulaic](https://arxiv.org/abs/2610.39380)（2026） — 由 agent 逐步构造软硬件协同优化问题，求解器搜索、验证器和测量检查结果；以独立的 GB10 实测、Ventus 仿真与证明复用实验研究各环节。
 - [IMPACT](https://arxiv.org/abs/2610.39040)（2026） — 以遗传搜索和约束感知修复探索非整除 tiling 的加速器映射，将不可行候选修复为可行映射，覆盖灵活架构与受限 CIM 架构。
+- [KD-DSE](https://arxiv.org/abs/2611.22411)（2026-11-17，补录） — 把架构知识检索、瓶颈诊断与五状态受约束 agent 接入 gem5–McPAT，以两阶段策略分配有限微架构仿真预算；代码计划录用后开放。
 - [MiracleGro / BLOOM](https://arxiv.org/abs/2611.26517)（2026） — 将 BOOM 微架构修改、周期级 RTL profiling、综合面积与关键路径反馈纳入 agent 循环；最终用 FireSim 验证完整 SPEC CPU2017，并结合 Sky130 综合频率估计执行时间收益。
+- [MOSAIC](https://arxiv.org/abs/2611.31733)（2026） — 在不更新语言模型权重的情况下，保存评估经验并交叉组合机制不同的缓存替换策略，以未参与搜索的工作负载检验迁移，并探索预取策略。
+- [NEVA](https://arxiv.org/abs/2611.33346)（2026） — 从论文提取架构概念库，演化自然语言微架构规格并用硬件约束与诊断反馈协调策略，在单核和多核未见工作负载上评估。
 - [PaFeDSE](https://arxiv.org/abs/2610.34838)（2026） — 利用 Pareto 命中与未命中反馈引导乱序处理器微架构搜索，并过滤反复低优先级候选，减少仿真和候选处理开销。
 
 ## 架构与映射评估
@@ -1184,6 +1226,7 @@ Covers circuit representation and performance prediction, RTL and logic optimiza
 
 - [ASTRA-sim](https://github.com/astra-sim/astra-sim) — 联合模拟分布式 AI 的工作负载调度、集合通信与计算/存储/网络架构，支持多层次系统设计探索。 [后续论文](https://arxiv.org/abs/2606.10440)
 - [MLCommons Chakra](https://github.com/mlcommons/chakra) — 以开放执行图描述 AI workload 的计算、访存、通信和依赖，并提供 trace 转换、生成及仿真衔接工具。 [格式与工具指南](https://github.com/mlcommons/chakra/blob/main/USER_GUIDE.md) [新版论文](https://arxiv.org/abs/2605.11333)
+- [ProtoBridge](https://arxiv.org/abs/2611.30191)（2026） — 在 ns-3 上用操作到数据包及包执行两层抽象建模 LLM 集群协议、争用和依赖，经 H200 NVLink4 与 C500 MetaXLink 测量校验，并构建快速代理模型。
 
 
 ---
@@ -1197,6 +1240,7 @@ Covers circuit representation and performance prediction, RTL and logic optimiza
 - [FlashAttention](https://github.com/Dao-AILab/flash-attention) — 围绕 GPU 存储层次与数据搬运设计精确注意力计算，是算法、kernel 和硬件协同优化的代表。
 - [Insights into DeepSeek-V3](https://arxiv.org/abs/2505.09343)（2025） — 从 MLA、MoE、FP8 与网络拓扑出发，系统讨论大模型训练和推理对计算、存储及通信硬件的要求。
 - [Native Sparse Attention](https://arxiv.org/abs/2502.11089)（2025） — 将可训练稀疏注意力与硬件算术强度和访问模式一起设计，结合 token 压缩、选择与局部窗口。
+- [Ternix](https://arxiv.org/abs/2611.36480)（2026） — 从 Qwen3.5-9B 在线蒸馏三值连接与共享缩放，配合紧凑权重编码、查表计算及并行调度实现 CPU 推理，并分别报告模型质量与 x86/Arm 速度。
 
 
 ---
@@ -1220,6 +1264,7 @@ Covers circuit representation and performance prediction, RTL and logic optimiza
 - [KernelAudit](https://arxiv.org/abs/2611.15506)（2026-11-11，补录） — 按任务契约分别审计语义正确性、实现完整性和计时完整性，用压力测试、执行轨迹与计时检查定位 kernel 验证器的误接受和误拒绝。
 - [KernelBench](https://github.com/ScalingIntelligence/KernelBench)（2025） — 以 PyTorch 任务评估模型能否生成正确且更快的 GPU kernel，并提供运行与测量工具。
 - [KernelMosaic](https://arxiv.org/abs/2611.14604)（2026） — 以文本、参考实现和数学描述构建多样 CUDA 任务，生成经执行验证的解答与 agent 轨迹，并用其微调 Qwen3.5-9B 的 kernel 编写和工具反馈修正能力。
+- [KernelShift](https://github.com/cmu-l3/kernel-shift)（2026） — 从真实代码库构建 99 项评测 kernel，在 Arm Neon、SVE、SVE2 和 SME2 上用目标硬件反馈评估优化；全部工作负载正确后才计算相对专家实现的速度。 [论文](https://arxiv.org/abs/2611.29590)
 - [Kevin-32B](https://cognition.com/blog/kevin-32b)（2025） — 通过多轮强化学习训练 CUDA kernel 生成与优化模型，让模型利用执行反馈迭代代码。 [论文](https://arxiv.org/abs/2507.11948) [模型](https://huggingface.co/cognition-ai/Kevin-32B)
 - [LARK](https://arxiv.org/abs/2611.02028)（2026） — 用 Lean 4 固定 GPU 机器模型与算子语义，由 agent 分段证明生成 kernel 与 PyTorch 参考在精确算术下的功能及内存等价。
 - [MaxKernel](https://arxiv.org/abs/2609.04523)（2026） — 针对 TPU kernel 提供人机协作、自主优化和图搜索三种多 agent 模式，结合编译、测试和硬件 profiling。 [代码](https://github.com/AI-Hypercomputer/accelerator-agents)
@@ -1234,8 +1279,9 @@ Covers circuit representation and performance prediction, RTL and logic optimiza
 - [Arm KleidiAI](https://github.com/ARM-software/kleidiai) — 面向 Arm CPU 的 AI micro-kernel 库，提供按硬件架构优化的矩阵计算与数据打包例程。 [主仓库](https://gitlab.arm.com/kleidi/kleidiai)
 - [DeepEP](https://github.com/deepseek-ai/DeepEP) — 为 MoE expert parallelism 设计高吞吐与低延迟通信路径，连接模型路由、GPU kernel 和网络传输。
 - [oneDNN](https://github.com/uxlfoundation/oneDNN) — 提供深度学习算子与硬件专用 kernel；AMD 与 Intel 宣布计划将 ZenDNN 优化整合到 oneDNN，统一 PyTorch 在 x86 CPU 上的加速路径。 [整合公告](https://newsroom.amd.com/news/amd-intel-collaborate-simplify-ai-development-on-x86-cpus-pytorch/)
+- [Pudding](https://arxiv.org/abs/2611.30446)（2026） — 以架构描述驱动 MLIR 编译，把张量位切片、混合精度和 ILP 放置与布尔网络等式饱和结合，支持不同 DRAM 内计算原语的重定向。
 - [TauLang](https://arxiv.org/abs/2611.06079)（2026） — 面向静态调度加速器的 kernel 语言和编译器，把操作发射周期写成程序参数，并用整数线性规划联合求解张量放置与周期。
-- [TileLang](https://github.com/tile-ai/tilelang) — 以 tile 为核心表达 GPU、CPU 和加速器 kernel，简化底层优化与跨硬件后端实现。
+- [TileLang](https://github.com/tile-ai/tilelang) — 以 tile 表达跨硬件 kernel；v0.1.16 新增 Ascend 950 PTO 后端与 VMI 向量化，扩展 CuTeDSL 的 TMA、低精度矩阵运算及进程并行编译和共享缓存。 [v0.1.16](https://github.com/tile-ai/tilelang/releases/tag/v0.1.16)
 - [TLX (Triton Low-Level Extensions)](https://engineering.fb.com/2026/11/10/open-source/tlx-a-hardware-native-gpu-compiler-for-production-ml/)（2026） — 在 Triton 中显式控制 warp-group 执行、异步数据搬运和同步；Meta 分享其在推荐、推理与 LLM 预训练中的生产使用，以及模型、运行时和 kernel 协同优化实践。
 - [Triton](https://github.com/triton-lang/triton) — 用于编写高性能 GPU kernel 的语言和编译器，是多项 kernel agent 的代码生成目标。
 
@@ -1252,8 +1298,11 @@ AI EDA 将模型接入芯片设计与验证，组织工具调用、设计上下�
 - [ACE-RTL](https://github.com/NVlabs/ACE-RTL)（2026） — NVIDIA 以生成、反思和协调三个角色维护迭代上下文，结合仿真反馈生成、验证与修复 RTL。 [论文](https://arxiv.org/abs/2602.10218) [Nemotron RTL 实践](https://developer.nvidia.com/blog/nvidia-nemotron-3-ultra-leads-open-models-on-accuracy-and-efficiency-in-agentic-rtl-coding/)
 - [AHRR](https://github.com/ZijD/AHRR)（2026） — 组合 agent 驱动 HLS 与编译后的 RTL 细化，比较不同抽象层对硬件设计效率的影响。 [论文](https://arxiv.org/abs/2609.21157)
 - [AMD Ross](https://github.com/Xilinx/ross-ai-assistant)（2026） — AMD 的 FPGA/SoC agent skills 与示例，通过 MCP 连接 Vivado，覆盖 RTL 仿真、时序分析、HLS 优化和板上调试。 [MCP 与工具下载](https://www.amd.com/en/support/downloads/ross-agentic-ai.html)
+- [Decision-Guided RTL Generation](https://arxiv.org/abs/2611.28667)（2026-11-21，补录） — 以专用决策模型选择何时生成 testbench、修复或重新生成 RTL，再结合仿真结果和模型评分选取候选，研究固定候选预算下的正确性与推理成本。
 - [FPGA-GEN](https://arxiv.org/abs/2611.25351)（2026） — 用显式任务契约和有界工具反馈生成、选择与修复 HLS C，以协同仿真、Vivado 综合和器件适配检查筛选候选，并保留同一 RTL 的验收证据。
 - [HLSClaw](https://github.com/gjskywalker/HLSClaw)（2026） — 把 HLS 代码重构和 directive 搜索做成可执行 skills，由 agent 根据综合反馈编排；在真实 HLS 基准上相对 ScaleHLS 取得 1.98 倍几何平均延迟提升。 [论文](https://arxiv.org/abs/2611.02784)
+- [Kolpona](https://arxiv.org/abs/2611.33973)（2026） — 在 Qwen3.5-4B 与 Qwen3.8-27B 上结合闭式神经元权重编辑、独立任务 testbench 筛选和推理期工具调用；权重编辑不使用梯度训练，最终候选按规格与仿真选择。
+- [Layered Formal Guidance](https://arxiv.org/abs/2611.30766)（2026） — 把形式属性作为自然语言规格与 RTL 的中间语义层，依次补充规格、检查属性一致性，并利用反例修正生成代码。
 - [LLM Agent-Based Design of RISC-V CPUs with FPGA-in-the-Loop Evaluation](https://arxiv.org/abs/2610.39570)（2026） — 在人类监督下用 Artix-7 板上测量指导 RISC-V 微架构迭代，并以长程运行反馈定位性能退化；公开 RTL 快照与案例记录。 [实验材料](https://github.com/kadomoto-lab/llm-cpu-fpga-loop)
 - [MementoHLS](https://github.com/ZD-zhu/MementoHLS)（2026） — 把跨任务 HLS 修复知识写成可执行契约，并用本任务的失败轨迹阻止无效修改；在 94 个 HLS-Eval 任务上报告同一候选的仿真且综合 pass@1 为 58.9%（对照 41.7%）。 [论文](https://arxiv.org/abs/2611.07324)
 - [Spec2RTL-Agent](https://arxiv.org/abs/2506.13905)（2025） — NVIDIA、Cadence 与 Georgia Tech 将复杂规格分解为实现计划，通过多 agent 生成和修正可综合 C++，再经 HLS 转换为 RTL。
@@ -1261,11 +1310,14 @@ AI EDA 将模型接入芯片设计与验证，组织工具调用、设计上下�
 ## 验证、调试与设计数据查询
 
 - [Agentic UVM Testbench Synthesis](https://arxiv.org/abs/2611.16202)（2026） — 从编码接口、协议与覆盖意图的 Verification Manifest 生成 UVM testbench，以分类编译诊断和覆盖缺口双闭环修复，作者在 AMBA 桥接等案例中保留人工纠正。
+- [ARGUS](https://arxiv.org/abs/2611.26815)（2026-11-20，补录） — 从规格和 SVA 提取模块契约，按覆盖缺口密度选择聚类或局部修复，生成带黄金 scoreboard 的定向测试，并以形式证明支持不可达覆盖点排除。
 - [Back-to-the-Future (BTTF)](https://arxiv.org/abs/2610.06790)（2026） — 把仿真波形存入 SQLite，让 agent 根据自然语言查询信号，并关联对应版本的 RTL。
 - [ChipXplore](https://github.com/scale-lab/ChipXplore)（2025） — 把 PDK 库与物理设计数据分别组织成 SQL 和图数据库，支持自然语言查询和探索。
 - [GI-RTL-Fuzz](https://arxiv.org/abs/2610.38489)（2026） — 以 BNF 语法覆盖引导 LLM 生成 RTL，对 Verilator、Icarus Verilog 和 ModelSim 做差分测试，定位 lint 与仿真输出不一致。
 - [GRODE-RTL](https://arxiv.org/abs/2611.25661)（2026） — 从可疑寄存器提取单时钟级扇入锥，将网表节点映射回源码并按依赖距离压缩上下文，帮助工具型 agent 修复跨代码区域的 RTL 故障。
 - [MicroAssert](https://arxiv.org/abs/2611.24872)（2026） — 从 CPU RTL 识别微架构功能区域，以结构化契约生成局部与跨区域断言，再用形式证明及覆盖反馈扩展验证范围。
+- [QiMeng-TheoremV](https://arxiv.org/abs/2611.36857)（2026） — 通过 Yosys/RTLIL 到 Lean 4 的层次化翻译及 agent 提出的中间模型，将 RTL 与高层参考的等价证明拆成引理链，结合差分仿真筛选和证明反馈修订。
+- [RTLDetective](https://arxiv.org/abs/2611.31709)（2026） — 从 RTL 依赖图和失败波形提取线索，通过定向仿真干预定位可疑逻辑，再结合设计知识生成修复，并缓存跨轮上下文。
 - [RTLExplain](https://research.ibm.com/publications/rtlexplain-a-structured-approach-to-rtl-code-summarization-and-question-answering-for-medium-to-large-designs-using-llms--1)（2025） — IBM 为中大型 RTL 项目构建结构化知识库，结合 RAG 支持代码摘要、文档生成与设计问答。
 - [RTLREX](https://arxiv.org/abs/2611.10798)（2026-11-07，补录） — 从门级网表或真值表恢复高层 RTL，以工具辅助结构分析和语法代价改写压缩表示，并用独立等价检查验证全部输入行为。
 - [UCAgent](https://github.com/XS-MLVP/UCAgent)（2026） — 以分阶段检查和 Python 验证工具链组织 RTL 验证，连接 Picker、Toffee 与大模型。 [论文](https://arxiv.org/abs/2603.25768)
@@ -1288,6 +1340,7 @@ AI EDA 将模型接入芯片设计与验证，组织工具调用、设计上下�
 
 ## 工具编排、评测与跨任务记忆
 
+- [ChipArc](https://arxiv.org/abs/2611.37679)（2026） — 用确定性验证器决定 RTL 修改的接受与回退，将已验证修复记录写入有界跨任务记忆；在 CVDP、ChipBench 及单独的 GCD/RSA 物理优化案例中检查流程。
 - [ChipMEM](https://arxiv.org/abs/2609.27067)（2026） — 将经过综合、仿真或形式验证的经验存为跨任务记忆，辅助后续芯片设计工具选择与执行。
 - [ChipOmni](https://arxiv.org/abs/2611.13020)（2026-11-09，补录） — 结合多模态理解、动态规划和工具验证更新任务上下文，覆盖模拟电路、RTL、testbench 与断言生成，并报告 RISC-V 规格到微型 SoC GDSII 的案例。
 - [Design Conductor / VerCore](https://arxiv.org/abs/2603.08716)（2026） — 从规格生成 RISC-V RTL，完成验证并在 ASAP7 工艺模型下生成 GDS，探索长流程 agent 设计。 [后续 FPGA 案例](https://arxiv.org/abs/2605.05170)
@@ -1349,7 +1402,7 @@ AI EDA 将模型接入芯片设计与验证，组织工具调用、设计上下�
 ### AI 芯片设计平台
 
 - [Agentrys Studio](https://agentrys.ai/solutions) — 提供多 agent 工作流构建、EDA 工具连接、评测迭代和团队部署能力。
-- [ChipAgents](https://chipagents.ai/) — 面向芯片设计与验证的 agent 平台，另发布 Build-A-Chip-Bench 长流程评测计划。
+- [ChipAgents](https://chipagents.ai/) — 以 IC-star、工程知识和物理反馈组织数字与模拟设计验证；11 月 23 日宣布瑞萨扩大跨地区采用，PPA 优化 RTL 收敛与模拟设计属于下一阶段合作。 [瑞萨采用公告](https://chipagents.ai/newsroom/chipagents-renesas-ai-native-chip-design)
 - [Chipmind](https://www.chipmind.ai/) — 利用工程上下文与 EDA 工具协助 SoC 设计、集成和调试。
 - [ChipNexus NEX](https://docs.chipnexus.ai/) — 原 Primis AI 的商业芯片设计 agent 框架，支持命令行、协作模式及多工具编排。
 - [Cognichip](https://www.cognichip.ai/) — 面向半导体设计的 ACI 平台，将设计生成、修改、验证与优化纳入统一工作流。
@@ -1612,22 +1665,29 @@ Parasitic Extraction → Post-layout Simulation → Signoff
 
 - [ASPEN](https://research.nvidia.com/labs/electronic-design-automation/publication/deng2025aspen/)（2025） — Cornell、NVIDIA 与 UMD 让 LLM 提议和选择 e-graph 重写规则，再用 PPA 反馈搜索功能等价的 RTL 数据通路。 [论文](https://www.csl.cornell.edu/~zhiruz/pdfs/aspen-mlcad2025.pdf)
 - [DiffScope](https://arxiv.org/abs/2611.27035)（2026） — 将候选的在线面积轨迹与基准 RTL 的完整综合轨迹配对，以校准下界提前停止无竞争力的综合运行，减少 agent RTL 搜索的评估开销而无需训练预测器。
+- [LLM-Assisted RTL Clock Gating](https://arxiv.org/abs/2611.29461)（2026-11-22，补录） — 按用户选择的 Idle、Typical 或 Peak 工作负载定位低效门控寄存器，由四类 agent 改写 RTL，仅接受等价且满足面积、时序约束的综合后降功耗改动。
 - [PRISM](https://arxiv.org/abs/2611.11051)（2026-11-08，补录） — 用综合结果训练成对排序奖励模型，结合不确定性与候选多样性分配 Design Compiler 调用预算，以编译和仿真筛选 LLM 改写并维护 PPA Pareto 档案。
+- [RTL–Synthesis Co-Optimization](https://arxiv.org/abs/2611.29582)（2026） — 用区域图表示和 PPA 反馈训练高斯过程，以贝叶斯优化和 LLM 路由器选择修改 RTL 或综合算法，再将区域改动整合到设计。
 - [SynAct](https://arxiv.org/abs/2608.12751)（2026） — 读取实时综合报告和工具知识，闭环选择命令并优化时序及 PPA。
 
 ## Physical Design Optimization
 
+- [AgentDRC](https://arxiv.org/abs/2611.31876v2)（2026） — 用多模态几何特征和结构化空间关系过滤无关图形，协调四类 agent 修复 DRC，并以几何与语义约束复核；代码和任务计划在录用后开放。
 - [AlphaChip / Circuit Training](https://github.com/google-research/circuit_training) — 用分布式深度强化学习进行芯片宏单元布局，公开训练框架与 checkpoint。
 - [C3PO](https://research.nvidia.com/labs/electronic-design-automation/publication/lu2026aspdac/)（2026） — NVIDIA 以 GPU 可微优化联合处理时序、可布线性与线长，并在布局迭代中调整多目标权重。 [论文](https://hhsiao30.github.io/papers/yichen_apsdac26__Camera_Ready_eXpress.pdf)
 - [CROP](https://arxiv.org/abs/2507.02128)（2025） — Duke 与 Synopsys 将 RTL 分层摘要转成设计向量，检索相似电路的参数经验，再用 RAG 与 LLM 引导 EDA 流程调参。
 - [CU-3D](https://arxiv.org/abs/2611.11475)（2026） — 基于商业 EDA 与 ASAP7 模型构建面对面混合键合 3D IC 的 RTL-to-GDS 流程，联合分配数据、时钟与电源键合点并协调分区、布局、CTS 和布线。
+- [DiversePlace](https://github.com/William030422/NIPS2026-DiversePlace)（2026） — 以逐步扩展布局时域的 PPO 和质量门控多样性奖励，保留多种 HPWL 有竞争力的宏布局供后续选择；公开 ISPD2005 训练配置与实现。 [论文](https://arxiv.org/abs/2611.34472)
 - [DREAMPlace](https://github.com/limbo018/DREAMPlace) — 借用深度学习计算框架和 GPU 加速全局及详细布局，为学习型物理设计提供基础。
 - [E-Layout](https://arxiv.org/abs/2610.26432)（2026） — 通过 e-graph 等价饱和、图检索增强生成与设计级时序反馈 RL，联合选择布局后子电路的逻辑变换和物理实现。
 - [EGGPlacer](https://arxiv.org/abs/2610.33099)（2026） — 在反向扩散中注入解析布局与可微热模型反馈，联合考虑标准单元分布、全网表线长和温度，引导宏单元布局。
 - [Flow-Matching Global Routing](https://arxiv.org/abs/2611.02304)（2026-11-02，补录） — 用 flow matching 预测全局布线代价图，再以受约束 A* 连接多端网络，研究线长、过孔与拥塞约束下的搜索和跨规模泛化。
+- [GRADPlace](https://arxiv.org/abs/2611.27287)（2026-11-20，补录） — 把概率加权候选布线表示为随单元移动的线段，将静电布线目标的梯度传回单元坐标，以布线反馈改善可布通性。
 - [LEGO-Size](https://research.nvidia.com/labs/electronic-design-automation/publication/lu2025ispd/)（2025） — NVIDIA 对库单元序列进行专用 Transformer 自监督预训练和监督学习，再用 GPU 可微时序分析优化门尺寸。 [论文](https://research.nvidia.com/labs/electronic-design-automation/papers/yichen_LEGO_ispd25.pdf)
 - [OpenROAD AutoTuner](https://github.com/The-OpenROAD-Project/OpenROAD-flow-scripts/tree/master/tools/AutoTuner) — 通过分布式超参数搜索自动调节 RTL-to-GDS 流程参数，并收集 PPA 指标。
+- [PILOT-Agent](https://arxiv.org/abs/2611.37032)（2026） — 把物理设计阶段配置前缀构成蒙特卡洛搜索树，由 LLM 提议、代理模型筛选和 Pareto 档案分配全流程执行预算，搜索干净且可行的多目标方案。
 - [qLevelPlace](https://arxiv.org/abs/2611.04019)（2026） — 将 RSFQ 电路的逻辑门与 splitter 分阶段布局，用时序感知的二次代价惩罚长互连；在基准电路上相对 qPlace 平均达到 2.65 倍时钟频率，并减少 51% 面积。
+- [Reverse Seam-Carving](https://github.com/ABKGroup/ReverseSeamcarving)（2026-11-21，补录） — 在固定芯片面积与利用率下预置贯穿核心的低密度空白带，以单次参考运行校准 SeamGain 参数选择，并在 OpenROAD/ASAP7 中评估布线后线长。 [论文](https://arxiv.org/abs/2611.28511)
 - [TAPCO-G](https://arxiv.org/abs/2611.13931)（2026） — 由外层 agent 调整或改写时序修复策略，内层以 STA 锚定图模型和分级功耗估计筛选候选，再用实际物理实现反馈优化布局后功耗与时序。
 
 ## Analog Circuit Design

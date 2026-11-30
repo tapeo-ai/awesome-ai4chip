@@ -5,8 +5,11 @@ AI EDA 将模型接入芯片设计与验证，组织工具调用、设计上下�
 - [ACE-RTL](https://github.com/NVlabs/ACE-RTL)（2026） — NVIDIA 以生成、反思和协调三个角色维护迭代上下文，结合仿真反馈生成、验证与修复 RTL。 [论文](https://arxiv.org/abs/2602.10218) [Nemotron RTL 实践](https://developer.nvidia.com/blog/nvidia-nemotron-3-ultra-leads-open-models-on-accuracy-and-efficiency-in-agentic-rtl-coding/)
 - [AHRR](https://github.com/ZijD/AHRR)（2026） — 组合 agent 驱动 HLS 与编译后的 RTL 细化，比较不同抽象层对硬件设计效率的影响。 [论文](https://arxiv.org/abs/2609.21157)
 - [AMD Ross](https://github.com/Xilinx/ross-ai-assistant)（2026） — AMD 的 FPGA/SoC agent skills 与示例，通过 MCP 连接 Vivado，覆盖 RTL 仿真、时序分析、HLS 优化和板上调试。 [MCP 与工具下载](https://www.amd.com/en/support/downloads/ross-agentic-ai.html)
+- [Decision-Guided RTL Generation](https://arxiv.org/abs/2611.28667)（2026-11-21，补录） — 以专用决策模型选择何时生成 testbench、修复或重新生成 RTL，再结合仿真结果和模型评分选取候选，研究固定候选预算下的正确性与推理成本。
 - [FPGA-GEN](https://arxiv.org/abs/2611.25351)（2026） — 用显式任务契约和有界工具反馈生成、选择与修复 HLS C，以协同仿真、Vivado 综合和器件适配检查筛选候选，并保留同一 RTL 的验收证据。
 - [HLSClaw](https://github.com/gjskywalker/HLSClaw)（2026） — 把 HLS 代码重构和 directive 搜索做成可执行 skills，由 agent 根据综合反馈编排；在真实 HLS 基准上相对 ScaleHLS 取得 1.98 倍几何平均延迟提升。 [论文](https://arxiv.org/abs/2611.02784)
+- [Kolpona](https://arxiv.org/abs/2611.33973)（2026） — 在 Qwen3.5-4B 与 Qwen3.8-27B 上结合闭式神经元权重编辑、独立任务 testbench 筛选和推理期工具调用；权重编辑不使用梯度训练，最终候选按规格与仿真选择。
+- [Layered Formal Guidance](https://arxiv.org/abs/2611.30766)（2026） — 把形式属性作为自然语言规格与 RTL 的中间语义层，依次补充规格、检查属性一致性，并利用反例修正生成代码。
 - [LLM Agent-Based Design of RISC-V CPUs with FPGA-in-the-Loop Evaluation](https://arxiv.org/abs/2610.39570)（2026） — 在人类监督下用 Artix-7 板上测量指导 RISC-V 微架构迭代，并以长程运行反馈定位性能退化；公开 RTL 快照与案例记录。 [实验材料](https://github.com/kadomoto-lab/llm-cpu-fpga-loop)
 - [MementoHLS](https://github.com/ZD-zhu/MementoHLS)（2026） — 把跨任务 HLS 修复知识写成可执行契约，并用本任务的失败轨迹阻止无效修改；在 94 个 HLS-Eval 任务上报告同一候选的仿真且综合 pass@1 为 58.9%（对照 41.7%）。 [论文](https://arxiv.org/abs/2611.07324)
 - [Spec2RTL-Agent](https://arxiv.org/abs/2506.13905)（2025） — NVIDIA、Cadence 与 Georgia Tech 将复杂规格分解为实现计划，通过多 agent 生成和修正可综合 C++，再经 HLS 转换为 RTL。
@@ -14,11 +17,14 @@ AI EDA 将模型接入芯片设计与验证，组织工具调用、设计上下�
 ## 验证、调试与设计数据查询
 
 - [Agentic UVM Testbench Synthesis](https://arxiv.org/abs/2611.16202)（2026） — 从编码接口、协议与覆盖意图的 Verification Manifest 生成 UVM testbench，以分类编译诊断和覆盖缺口双闭环修复，作者在 AMBA 桥接等案例中保留人工纠正。
+- [ARGUS](https://arxiv.org/abs/2611.26815)（2026-11-20，补录） — 从规格和 SVA 提取模块契约，按覆盖缺口密度选择聚类或局部修复，生成带黄金 scoreboard 的定向测试，并以形式证明支持不可达覆盖点排除。
 - [Back-to-the-Future (BTTF)](https://arxiv.org/abs/2610.06790)（2026） — 把仿真波形存入 SQLite，让 agent 根据自然语言查询信号，并关联对应版本的 RTL。
 - [ChipXplore](https://github.com/scale-lab/ChipXplore)（2025） — 把 PDK 库与物理设计数据分别组织成 SQL 和图数据库，支持自然语言查询和探索。
 - [GI-RTL-Fuzz](https://arxiv.org/abs/2610.38489)（2026） — 以 BNF 语法覆盖引导 LLM 生成 RTL，对 Verilator、Icarus Verilog 和 ModelSim 做差分测试，定位 lint 与仿真输出不一致。
 - [GRODE-RTL](https://arxiv.org/abs/2611.25661)（2026） — 从可疑寄存器提取单时钟级扇入锥，将网表节点映射回源码并按依赖距离压缩上下文，帮助工具型 agent 修复跨代码区域的 RTL 故障。
 - [MicroAssert](https://arxiv.org/abs/2611.24872)（2026） — 从 CPU RTL 识别微架构功能区域，以结构化契约生成局部与跨区域断言，再用形式证明及覆盖反馈扩展验证范围。
+- [QiMeng-TheoremV](https://arxiv.org/abs/2611.36857)（2026） — 通过 Yosys/RTLIL 到 Lean 4 的层次化翻译及 agent 提出的中间模型，将 RTL 与高层参考的等价证明拆成引理链，结合差分仿真筛选和证明反馈修订。
+- [RTLDetective](https://arxiv.org/abs/2611.31709)（2026） — 从 RTL 依赖图和失败波形提取线索，通过定向仿真干预定位可疑逻辑，再结合设计知识生成修复，并缓存跨轮上下文。
 - [RTLExplain](https://research.ibm.com/publications/rtlexplain-a-structured-approach-to-rtl-code-summarization-and-question-answering-for-medium-to-large-designs-using-llms--1)（2025） — IBM 为中大型 RTL 项目构建结构化知识库，结合 RAG 支持代码摘要、文档生成与设计问答。
 - [RTLREX](https://arxiv.org/abs/2611.10798)（2026-11-07，补录） — 从门级网表或真值表恢复高层 RTL，以工具辅助结构分析和语法代价改写压缩表示，并用独立等价检查验证全部输入行为。
 - [UCAgent](https://github.com/XS-MLVP/UCAgent)（2026） — 以分阶段检查和 Python 验证工具链组织 RTL 验证，连接 Picker、Toffee 与大模型。 [论文](https://arxiv.org/abs/2603.25768)
@@ -41,6 +47,7 @@ AI EDA 将模型接入芯片设计与验证，组织工具调用、设计上下�
 
 ## 工具编排、评测与跨任务记忆
 
+- [ChipArc](https://arxiv.org/abs/2611.37679)（2026） — 用确定性验证器决定 RTL 修改的接受与回退，将已验证修复记录写入有界跨任务记忆；在 CVDP、ChipBench 及单独的 GCD/RSA 物理优化案例中检查流程。
 - [ChipMEM](https://arxiv.org/abs/2609.27067)（2026） — 将经过综合、仿真或形式验证的经验存为跨任务记忆，辅助后续芯片设计工具选择与执行。
 - [ChipOmni](https://arxiv.org/abs/2611.13020)（2026-11-09，补录） — 结合多模态理解、动态规划和工具验证更新任务上下文，覆盖模拟电路、RTL、testbench 与断言生成，并报告 RISC-V 规格到微型 SoC GDSII 的案例。
 - [Design Conductor / VerCore](https://arxiv.org/abs/2603.08716)（2026） — 从规格生成 RISC-V RTL，完成验证并在 ASAP7 工艺模型下生成 GDS，探索长流程 agent 设计。 [后续 FPGA 案例](https://arxiv.org/abs/2605.05170)

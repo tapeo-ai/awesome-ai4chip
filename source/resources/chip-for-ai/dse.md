@@ -12,7 +12,10 @@ description: "通过搜索、仿真与性能建模探索加速器架构、映射
 - [CriticNPU](https://github.com/bruno686/CriticNPU)（2026） — 用在线校准的 Roofline critic 在仿真前筛选 NPU 配置、在仿真后解释 prefill/decode 瓶颈，再指导 LLM 架构规划；公开 NeuSim、搜索实现与实验工具。 [论文](https://arxiv.org/abs/2611.24733)
 - [Formulaic](https://arxiv.org/abs/2610.39380)（2026） — 由 agent 逐步构造软硬件协同优化问题，求解器搜索、验证器和测量检查结果；以独立的 GB10 实测、Ventus 仿真与证明复用实验研究各环节。
 - [IMPACT](https://arxiv.org/abs/2610.39040)（2026） — 以遗传搜索和约束感知修复探索非整除 tiling 的加速器映射，将不可行候选修复为可行映射，覆盖灵活架构与受限 CIM 架构。
+- [KD-DSE](https://arxiv.org/abs/2611.22411)（2026-11-17，补录） — 把架构知识检索、瓶颈诊断与五状态受约束 agent 接入 gem5–McPAT，以两阶段策略分配有限微架构仿真预算；代码计划录用后开放。
 - [MiracleGro / BLOOM](https://arxiv.org/abs/2611.26517)（2026） — 将 BOOM 微架构修改、周期级 RTL profiling、综合面积与关键路径反馈纳入 agent 循环；最终用 FireSim 验证完整 SPEC CPU2017，并结合 Sky130 综合频率估计执行时间收益。
+- [MOSAIC](https://arxiv.org/abs/2611.31733)（2026） — 在不更新语言模型权重的情况下，保存评估经验并交叉组合机制不同的缓存替换策略，以未参与搜索的工作负载检验迁移，并探索预取策略。
+- [NEVA](https://arxiv.org/abs/2611.33346)（2026） — 从论文提取架构概念库，演化自然语言微架构规格并用硬件约束与诊断反馈协调策略，在单核和多核未见工作负载上评估。
 - [PaFeDSE](https://arxiv.org/abs/2610.34838)（2026） — 利用 Pareto 命中与未命中反馈引导乱序处理器微架构搜索，并过滤反复低优先级候选，减少仿真和候选处理开销。
 
 ## 架构与映射评估
@@ -33,3 +36,4 @@ description: "通过搜索、仿真与性能建模探索加速器架构、映射
 
 - [ASTRA-sim](https://github.com/astra-sim/astra-sim) — 联合模拟分布式 AI 的工作负载调度、集合通信与计算/存储/网络架构，支持多层次系统设计探索。 [后续论文](https://arxiv.org/abs/2606.10440)
 - [MLCommons Chakra](https://github.com/mlcommons/chakra) — 以开放执行图描述 AI workload 的计算、访存、通信和依赖，并提供 trace 转换、生成及仿真衔接工具。 [格式与工具指南](https://github.com/mlcommons/chakra/blob/main/USER_GUIDE.md) [新版论文](https://arxiv.org/abs/2605.11333)
+- [ProtoBridge](https://arxiv.org/abs/2611.30191)（2026） — 在 ns-3 上用操作到数据包及包执行两层抽象建模 LLM 集群协议、争用和依赖，经 H200 NVLink4 与 C500 MetaXLink 测量校验，并构建快速代理模型。

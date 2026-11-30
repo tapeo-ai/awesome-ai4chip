@@ -38,7 +38,7 @@
 ### AI 芯片设计平台
 
 - [Agentrys Studio](https://agentrys.ai/solutions) — 提供多 agent 工作流构建、EDA 工具连接、评测迭代和团队部署能力。
-- [ChipAgents](https://chipagents.ai/) — 面向芯片设计与验证的 agent 平台，另发布 Build-A-Chip-Bench 长流程评测计划。
+- [ChipAgents](https://chipagents.ai/) — 以 IC-star、工程知识和物理反馈组织数字与模拟设计验证；11 月 23 日宣布瑞萨扩大跨地区采用，PPA 优化 RTL 收敛与模拟设计属于下一阶段合作。 [瑞萨采用公告](https://chipagents.ai/newsroom/chipagents-renesas-ai-native-chip-design)
 - [Chipmind](https://www.chipmind.ai/) — 利用工程上下文与 EDA 工具协助 SoC 设计、集成和调试。
 - [ChipNexus NEX](https://docs.chipnexus.ai/) — 原 Primis AI 的商业芯片设计 agent 框架，支持命令行、协作模式及多工具编排。
 - [Cognichip](https://www.cognichip.ai/) — 面向半导体设计的 ACI 平台，将设计生成、修改、验证与优化纳入统一工作流。
