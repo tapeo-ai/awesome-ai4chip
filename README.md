@@ -26,20 +26,20 @@
 
 <!-- website-link:end -->
 
-<sub>更新于 2026 年 11 月 23 日。</sub>
+<sub>更新于 2026 年 11 月 30 日。</sub>
 
 ## Latest
 
 <!-- latest:start -->
 
-- **2026-11-20** · [MiracleGro / BLOOM](https://arxiv.org/abs/2611.26517) — 以 RTL profiling、综合面积和时序反馈迭代 BOOM 微架构，用 FireSim 跑完整 SPEC CPU2017，并结合综合频率估计性能。
-- **2026-11-20** · [IHP Open PDK 0.4.0](https://github.com/IHP-GmbH/IHP-Open-PDK/releases/tag/v.0.4.0) — 更新 SG13G2 与 SG13CMOS5L 的器件、guard-ring、寄生角和验证支持，修正失配与全局变化模型。
-- **2026-11-19** · [Meta-RTL](https://arxiv.org/abs/2611.25891) — 在固定模型、EDA 流程和预算下演化 RTL 优化 harness，用综合、等价检查和未见设计检验策略迁移。
-- **2026-11-19** · [DVBench](https://github.com/JiaruQian/DVBench) — 以 95 项任务分阶段评测 UVM 验证；公开任务和容器工具，运行仍需 VCS/URG/UVM 及自行接入的仿真评分服务。
-- **2026-11-19** · [CRAFT](https://arxiv.org/abs/2611.25908) — 用器件查找表、工作点与小信号求解支撑模拟尺寸推理，并以独立 HSPICE 仿真验收商业 28 nm 电路。
-- **2026-11-18** · [OpenAI Chip Design Results](https://openai.com/index/advancing-chip-design-with-our-models/) — 报告与 Synopsys、AMD 的 RTL 优化实践，部分改动已纳入送厂设计；同时区分硅后验证与 RISC-V 仿真结果。
-- **2026-11-14（补录）** · [Execution-Grounded EDA Scripting](https://arxiv.org/abs/2611.19056v2) — 长鑫存储报告 MCP 连接 API 检索与沙箱执行的脚本生产实践，覆盖 PyAether、SKILL 和 Tcl；评测检查脚本效果。
-- **2026-11-09（补录）** · [Anthropic–Diode Electronics Prototypes](https://www.anthropic.com/research/claude-electronics-design) — Fable 5.2 协调 PCB、外壳与固件，Diode 工程师组装测试三款原型；电气、热及认证验证仍待完成。
+- **2026-11-28** · [ChipArc](https://arxiv.org/abs/2611.37679) — 以确定性验证器接受或回退 RTL 修改，将已验证经验写入跨任务记忆，并单独验证 GCD/RSA 物理优化流程。
+- **2026-11-27** · [TileLang 0.1.16](https://github.com/tile-ai/tilelang/releases/tag/v0.1.16) — 正式发布 Ascend 950 PTO 后端与 VMI 向量化，扩展 CuTeDSL、并行编译和共享缓存，支持跨硬件 kernel 开发。
+- **2026-11-27** · [QiMeng-TheoremV](https://arxiv.org/abs/2611.36857) — 用 Yosys/RTLIL 到 Lean 4 的翻译和 agent 提出的中间模型，连接 RTL 与高层参考的功能等价证明。
+- **2026-11-26** · [SecRTL-Bench](https://github.com/QianPeng369/SecRTL-Bench) — 公开 IP 级安全检测、定位与修复框架，提供漏洞实例及功能/安全验证包，分别检查修复是否可运行和是否消除安全违例。
+- **2026-11-24** · [CPU-Eval](https://github.com/next-edge-ai-ishihara/cpu-eval) — 以六款 RISC-V CPU 的 339 项子模块生成任务覆盖三种 HDL，将候选装回 CPU 并对照 ISA 参考轨迹。
+- **2026-11-24** · [Diffusion Language Models on AIMC](https://arxiv.org/abs/2611.32223) — 研究延迟 token 确认与去噪预算的抗噪性；16 芯片 eFlash 集群混合测试把线性矩阵运算放在芯片、其余计算留在数字域。
+- **2026-11-23** · [ChipAgents × Renesas](https://chipagents.ai/newsroom/chipagents-renesas-ai-native-chip-design) — 宣布瑞萨在多地区工程团队扩大采用，结合工程知识和物理反馈推进设计验证；PPA 优化 RTL 收敛与模拟设计仍为下一阶段计划。
+- **2026-11-23** · [KernelShift](https://github.com/cmu-l3/kernel-shift) — 公开跨 Arm Neon/SVE/SVE2/SME2 的 99 项 kernel 评测与硬件反馈环境，要求正确性通过后再计速度，并揭示新矩阵指令适配难点。
 
 <!-- latest:end -->
 

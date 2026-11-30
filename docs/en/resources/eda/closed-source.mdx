@@ -43,7 +43,7 @@ Tools for simulation and debug, synthesis and physical implementation, timing an
 ### AI Chip Design Platforms
 
 - [Agentrys Studio](https://agentrys.ai/solutions) — Provides multi-agent workflow building, EDA tool connections, iterative evaluation, and team deployment.
-- [ChipAgents](https://chipagents.ai/) — An agent platform for chip design and verification that also introduces the Build-A-Chip-Bench long-running workflow evaluation initiative.
+- [ChipAgents](https://chipagents.ai/) — Combines IC-star, engineering knowledge, and physical feedback for digital and analog design/verification; the November 23 announcement expands Renesas adoption across regions, with PPA-optimized RTL closure and analog design planned for the next phase. [Renesas adoption announcement](https://chipagents.ai/newsroom/chipagents-renesas-ai-native-chip-design)
 - [Chipmind](https://www.chipmind.ai/) — Uses engineering context and EDA tools to assist SoC design, integration, and debugging.
 - [ChipNexus NEX](https://docs.chipnexus.ai/) — Formerly Primis AI, a commercial chip design agent framework with command-line, collaboration, and multi-tool orchestration support.
 - [Cognichip](https://www.cognichip.ai/) — An ACI platform for semiconductor design that integrates generation, modification, verification, and optimization into a unified workflow.

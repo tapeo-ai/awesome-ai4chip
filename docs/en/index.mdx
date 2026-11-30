@@ -1,7 +1,7 @@
 ---
 title: "Awesome AI4Chip"
 description: "Papers, open-source projects, products, tutorials and executable environments for AI for Chip and Chip / Infra Co-design."
-updated: "2026-11-23"
+updated: "2026-11-30"
 ---
 
 ![AI4Chip research map](/assets/ai4chip-architecture.png)
@@ -20,14 +20,14 @@ We will continue building Awesome AI4Chip into **the most comprehensive source o
 
 ## Latest
 
-- **2026-11-20** · [MiracleGro / BLOOM](https://arxiv.org/abs/2611.26517) — Iterates BOOM microarchitecture with RTL profiling, synthesis area, and timing feedback, using full SPEC CPU2017 in FireSim plus synthesis frequency to estimate performance.
-- **2026-11-20** · [IHP Open PDK 0.4.0](https://github.com/IHP-GmbH/IHP-Open-PDK/releases/tag/v.0.4.0) — Updates devices, guard rings, parasitic corners, and verification support for SG13G2 and SG13CMOS5L, with mismatch and global-variation model corrections.
-- **2026-11-19** · [Meta-RTL](https://arxiv.org/abs/2611.25891) — Evolves RTL-optimization harnesses under fixed models, EDA flows, and budgets, checking transfer with synthesis, equivalence, and unseen designs.
-- **2026-11-19** · [DVBench](https://github.com/JiaruQian/DVBench) — Evaluates UVM verification stage by stage on 95 tasks; released tasks and container tools still require VCS/URG/UVM and a separately connected simulation/scoring service.
-- **2026-11-19** · [CRAFT](https://arxiv.org/abs/2611.25908) — Grounds analog-sizing reasoning in device tables, operating-point and small-signal solvers, with independent HSPICE validation on commercial 28 nm circuits.
-- **2026-11-18** · [OpenAI Chip Design Results](https://openai.com/index/advancing-chip-design-with-our-models/) — Reports RTL optimization with Synopsys and AMD, including changes adopted in a design sent to manufacturing, while distinguishing silicon validation from RISC-V simulation results.
-- **2026-11-14 (backfill)** · [Execution-Grounded EDA Scripting](https://arxiv.org/abs/2611.19056v2) — CXMT reports production scripting workflows that connect API retrieval and sandbox execution through MCP for PyAether, SKILL, and Tcl; evaluation checks script effects.
-- **2026-11-09 (backfill)** · [Anthropic–Diode Electronics Prototypes](https://www.anthropic.com/research/claude-electronics-design) — Fable 5.2 coordinates PCBs, enclosures, and firmware for three prototypes assembled and tested by Diode engineers; electrical, thermal, and certification validation remains pending.
+- **2026-11-28** · [ChipArc](https://arxiv.org/abs/2611.37679) — Uses deterministic verification to accept or roll back RTL edits, shares verified cross-task experience, and separately evaluates a GCD/RSA physical-optimization flow.
+- **2026-11-27** · [TileLang 0.1.16](https://github.com/tile-ai/tilelang/releases/tag/v0.1.16) — Releases an Ascend 950 PTO backend and VMI vectorization, extending CuTeDSL, parallel compilation, and shared caching for kernel development across hardware.
+- **2026-11-27** · [QiMeng-TheoremV](https://arxiv.org/abs/2611.36857) — Connects RTL to high-level reference models through functional-equivalence proofs using Yosys/RTLIL-to-Lean 4 translation and agent-proposed intermediate models.
+- **2026-11-26** · [SecRTL-Bench](https://github.com/QianPeng369/SecRTL-Bench) — Releases an IP-level security detection, localization, and repair framework with vulnerability and verification packages that separately check functional behavior and security violations.
+- **2026-11-24** · [CPU-Eval](https://github.com/next-edge-ai-ishihara/cpu-eval) — Covers three HDLs with 339 submodule-generation tasks from six RISC-V CPUs, reintegrating candidates and checking execution against reference ISA traces.
+- **2026-11-24** · [Diffusion Language Models on AIMC](https://arxiv.org/abs/2611.32223) — Studies noise resilience from delayed token commitment and denoising budgets; hybrid tests on a 16-chip eFlash cluster run linear matrix operations on-chip and other computation digitally.
+- **2026-11-23** · [ChipAgents × Renesas](https://chipagents.ai/newsroom/chipagents-renesas-ai-native-chip-design) — Announces expanded adoption across Renesas engineering regions using engineering knowledge and physical feedback; PPA-optimized RTL closure and analog design remain next-phase plans.
+- **2026-11-23** · [KernelShift](https://github.com/cmu-l3/kernel-shift) — Releases 99 kernel evaluations and hardware-feedback environments across Arm Neon/SVE/SVE2/SME2, gating speed scores on correctness and exposing difficulties adapting to new matrix instructions.
 
 ## Directory
 
