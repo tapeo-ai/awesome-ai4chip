@@ -17,10 +17,12 @@ description: "Search, simulation, and performance modeling for exploring acceler
 - [MOSAIC](https://arxiv.org/abs/2611.31733) (2026) — Stores evaluation lessons and crosses cache-replacement policies with distinct mechanisms without changing LLM weights, testing transfer on held-out workloads and extending the controller to prefetching.
 - [NEVA](https://arxiv.org/abs/2611.33346) (2026) — Extracts architectural concepts from papers to evolve natural-language microarchitecture specifications, coordinating policies with hardware constraints and diagnostic feedback across held-out single- and multicore workloads.
 - [PaFeDSE](https://arxiv.org/abs/2610.34838) (2026) — Uses Pareto-hit and Pareto-miss feedback to guide out-of-order microarchitecture search and filters persistently low-priority candidates to reduce simulation and candidate-processing overhead.
+- [SynerPart](https://arxiv.org/abs/2612.03273) (2026) — Maps RTL to gem5, feeds die-to-die delays from physical co-placement into workload simulation, and uses label-invariant Bayesian optimization to jointly search chiplet counts and module assignments.
 
 ## Architecture and Mapping Evaluation
 
 - [Accel-Sim](https://accel-sim.github.io/) — Combines trace-driven simulation and hardware validation for programmable accelerators such as GPUs, with power modeling for architecture and AI workload research.
+- [Agent-Synthesized DRAM Latency Models](https://arxiv.org/abs/2611.38375) (2026-11-28, backfill) — Uses a Ramulator 2/ChampSim harness for agents to synthesize readable immediate-response latency models, refining them against a cycle-level oracle, request traces, and synthetic traffic; studies transfer across simulators and DRAM configurations, with writes remaining a major error source.
 - [FoldSim](https://arxiv.org/abs/2611.26472) (2026) — Folds hierarchical RTL instances onto shared FPGA logic while preserving independent state, using static scheduling and external HBM to scale cycle-exact simulation on one Alveo V80.
 - [GenZ](https://github.com/abhibambhaniya/GenZ-LLM-Analyzer) (2024) — Analyzes compute, memory, and communication requirements across LLM inference scenarios to explore relationships between model characteristics and platform design parameters. [Paper](https://arxiv.org/abs/2406.01698)
 - [LLMCompass](https://github.com/PrincetonUniversity/LLMCompass) (2024) — Evaluates LLM inference platforms using execution, hardware mapping, and area-cost models, supporting chip-parameter and system-configuration exploration. [Paper](https://arxiv.org/abs/2312.03134)

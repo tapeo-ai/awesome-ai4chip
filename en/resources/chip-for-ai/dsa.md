@@ -1,6 +1,7 @@
 ## Domain-specific Accelerators
 
 - [Atik](https://github.com/AhmedZeer/atik) (2026) — An open-source Rocket Chip RoCC accelerator that executes matrix multiplication and streaming online-softmax attention on one shared fixed-point MAC mesh, passes its FireSim cycle-level tests, and separately reports Sky130 layout area. [Paper](https://arxiv.org/abs/2611.09522)
+- [AWS Trainium3SR](https://www.aboutamazon.com/news/aws/aws-trainium3sr-ai-inference-chip) (2026) — Pairs Trainium3 with a new SRAM chip for low-latency inference, demonstrating model–hardware co-design with Ergo; entered limited preview on December 1, with further capacity and model support planned.
 - [Cross-Domain Matrix Engine](https://arxiv.org/abs/2611.03503) (2026) — Reconfigures a systolic array into a tensor-style reduction per operation so one engine can serve small signal-processing matrices and large DNN matrix multiplications; the structure is checked on a Zynq-7020 FPGA and in ASAP 7 nm synthesis.
 - [EdgeALM](https://arxiv.org/abs/2611.30216) (2026) — Co-designs audio-model quantization, vocabulary pruning, separate convolution/matrix engines, and a coarse-grained ISA with agent-driven recursive optimization, validating audio-to-text and streaming audio inference on Alveo U50.
 - [Etched](https://www.etched.com/) — Co-designs chips, racks, interconnects, and software for large-model inference, with material on low-voltage inference and cluster-level memory.

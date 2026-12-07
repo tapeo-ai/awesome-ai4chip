@@ -47,6 +47,7 @@ description: "RTL、验证、PPA、物理设计、长流程和模拟电路评测
 - [ChipBench](https://github.com/zhongkaiyu/ChipBench)（2026） — 覆盖层次化 Verilog 生成、RTL 调试及 Python/SystemC/CXXRTL 参考模型生成。 [论文](https://arxiv.org/abs/2601.21448) ChipAgents 于 11 月 20 日公开 134 项 Verilog 生成与调试任务的审核修订集（补录），部分弱测试仍保留。 [审核修订集](https://huggingface.co/datasets/chipagents/ChipBench-verified)
 - [CLOSER-Bench](https://arxiv.org/abs/2607.16632)（2026） — 以 10 项试验任务比较 spec-to-RTL、RTL-to-GDS 和 spec-to-GDS 流程，研究预算分配与跨阶段修复。
 - [CVDP](https://github.com/NVlabs/cvdp_benchmark)（2025） — 由工程师编写芯片设计与验证任务，涵盖单模块和仓库级工作，并提供 Docker 运行环境。 部分任务使用商业 EDA 工具。 [论文](https://arxiv.org/abs/2506.14074) [数据](https://huggingface.co/datasets/nvidia/cvdp-benchmark-dataset) ChipAgents 于 11 月 20 日发布无商业工具子集的规格/测试修订（补录），部分弱测试仍保留。 [审核方法](https://chipagents.ai/research/open-rtl-benchmarks) [Non-agentic 修订集](https://huggingface.co/datasets/chipagents/cvdp-nonagentic-no-commercial-verified) [Agentic 修订集](https://huggingface.co/datasets/chipagents/cvdp-agentic-no-commercial-verified) [Heavy 修订集](https://huggingface.co/datasets/chipagents/cvdp-agentic-heavy-no-commercial-verified)
+- [IC-Atlas](https://arxiv.org/abs/2612.04375)（2026-11-25，补录） — 以 24 项数字和 9 项模拟 spec-to-layout 任务独立检查功能、物理与版图后指标；OTQ 按累计 CPU 工作积分最佳已验证质量，并以历史检查通过率折扣，衡量优化效率与有效性。
 
 ## 模拟、混合信号与多模态
 

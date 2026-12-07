@@ -6,6 +6,7 @@
 - [cocotb](https://github.com/cocotb/cocotb) — 以 Python 编写 testbench 并连接 HDL 仿真器，适合构建可执行任务与验证反馈。
 - [GEM](https://github.com/NVlabs/GEM)（2025） — NVIDIA 将 RTL 综合为 AIG 并映射到 GPU 上的布尔计算结构，加速逻辑仿真。
 - [Icarus Verilog](https://github.com/steveicarus/iverilog) — 开源 Verilog 编译与仿真工具，是多项 RTL 生成基准的执行后端。
+- [InFormal](https://github.com/mayurkubavat/informal)（2026） — Rust 形式性质验证器经 svlang 将 SystemVerilog/SVA 降为 Btor2，组合 IC3/BMC 等引擎；显式拒绝未建模结构，并在未预处理模型的新编码上复核内部位级结论，提供 Tcl、GUI 与 MCP 入口。 [论文](https://arxiv.org/abs/2612.05161)
 - [INSTA](https://github.com/NVlabs/INSTA)（2025） — NVIDIA 的 GPU 统计静态时序分析工具，提供可微时序梯度，支持门尺寸调整等物理设计优化。 [论文](https://research.nvidia.com/labs/electronic-design-automation/papers/yichen_INSTA_dac25.pdf)
 - [LibreLane](https://github.com/librelane/librelane) — 基于 OpenLane 2 的可扩展 Python RTL-to-GDS 流程，保存各步骤配置和设计状态；3.0.17 补充手工安装指南与版本清单，并回移 Magic 修复。 [3.0.17 发布](https://github.com/librelane/librelane/releases/tag/3.0.17)
 - [OpenROAD / OpenROAD-flow-scripts](https://github.com/The-OpenROAD-Project/OpenROAD) — 开放物理设计工具及 RTL-to-GDS 流程，为 agent 运行与 PPA 反馈提供基础环境。 [流程与示例](https://github.com/The-OpenROAD-Project/OpenROAD-flow-scripts)

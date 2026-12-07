@@ -12,10 +12,12 @@
 - [MOSAIC](https://arxiv.org/abs/2611.31733)（2026） — 在不更新语言模型权重的情况下，保存评估经验并交叉组合机制不同的缓存替换策略，以未参与搜索的工作负载检验迁移，并探索预取策略。
 - [NEVA](https://arxiv.org/abs/2611.33346)（2026） — 从论文提取架构概念库，演化自然语言微架构规格并用硬件约束与诊断反馈协调策略，在单核和多核未见工作负载上评估。
 - [PaFeDSE](https://arxiv.org/abs/2610.34838)（2026） — 利用 Pareto 命中与未命中反馈引导乱序处理器微架构搜索，并过滤反复低优先级候选，减少仿真和候选处理开销。
+- [SynerPart](https://arxiv.org/abs/2612.03273)（2026） — 自动建立 RTL 到 gem5 的对应，把物理共布局得到的 die-to-die 延迟反馈到工作负载仿真，再用标签不变的贝叶斯优化联合搜索 chiplet 数量与模块划分。
 
 ## 架构与映射评估
 
 - [Accel-Sim](https://accel-sim.github.io/) — 对 GPU 等可编程加速器进行轨迹驱动仿真与实机校验，配合功耗模型研究新架构及 AI workload。
+- [Agent-Synthesized DRAM Latency Models](https://arxiv.org/abs/2611.38375)（2026-11-28，补录） — 在 Ramulator 2/ChampSim harness 中让 agent 生成可读的即时响应延迟模型，以周期级 oracle、请求轨迹和合成流量迭代修正；研究跨模拟器与 DRAM 配置迁移，写请求仍是主要误差源。
 - [FoldSim](https://arxiv.org/abs/2611.26472)（2026） — 将层次 RTL 实例折叠到共享 FPGA 逻辑，保留独立状态并以静态调度和外部 HBM 扩展容量，在单张 Alveo V80 上进行大规模周期精确仿真。
 - [GenZ](https://github.com/abhibambhaniya/GenZ-LLM-Analyzer)（2024） — 分析不同 LLM 推理场景下的算力、存储和通信需求，探索模型特征与平台设计参数的关系。 [论文](https://arxiv.org/abs/2406.01698)
 - [LLMCompass](https://github.com/PrincetonUniversity/LLMCompass)（2024） — 用模型执行、硬件映射与面积成本模型评估 LLM 推理平台，支持芯片参数及系统配置探索。 [论文](https://arxiv.org/abs/2312.03134)

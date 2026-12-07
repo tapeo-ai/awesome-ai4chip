@@ -17,6 +17,7 @@ description: "RTL corpora, netlist and schematic data, and design data interface
 - [CircuitNet (1.0–3.0)](https://circuitnet.github.io/) (2022–2026) — Provides multimodal design data for congestion, DRC, IR drop, timing, and RTL-to-layout learning. [Code](https://github.com/circuitnet/CircuitNet) [Data](https://circuitnet.github.io/intro/download.html)
 - [Masala-CHAI](https://github.com/jitendra-bhandari/Masala-CHAI) (2024–2026) — Converts analog schematics into SPICE netlists and datasets using multimodal models, component detection, and verification.
 - [Netlistify](https://github.com/NYCU-AI-EDA/Netlistify) (2025) — NYCU and NVIDIA jointly identify devices, orientations, and connections to convert schematics into SPICE netlists, with synthetic images and pretrained models. [Paper](https://research.nvidia.com/labs/electronic-design-automation/papers/netlistify_mlcad25.pdf)
+- [STRATA](https://arxiv.org/abs/2611.39313) (2026-11-29, backfill) — Recovers topology and ports from unlabeled analog netlists, applies symmetry-orbit gm/ID sizing and SPICE filtering, and constructs verified topologies and multi-PDK Pareto cards to study reuse in design retrieval and sizing.
 
 ## Data Interfaces and Metric Formats
 

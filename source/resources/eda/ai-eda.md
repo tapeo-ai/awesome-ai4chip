@@ -17,6 +17,8 @@ AI EDA 将模型接入芯片设计与验证，组织工具调用、设计上下�
 - [Layered Formal Guidance](https://arxiv.org/abs/2611.30766)（2026） — 把形式属性作为自然语言规格与 RTL 的中间语义层，依次补充规格、检查属性一致性，并利用反例修正生成代码。
 - [LLM Agent-Based Design of RISC-V CPUs with FPGA-in-the-Loop Evaluation](https://arxiv.org/abs/2610.39570)（2026） — 在人类监督下用 Artix-7 板上测量指导 RISC-V 微架构迭代，并以长程运行反馈定位性能退化；公开 RTL 快照与案例记录。 [实验材料](https://github.com/kadomoto-lab/llm-cpu-fpga-loop)
 - [MementoHLS](https://github.com/ZD-zhu/MementoHLS)（2026） — 把跨任务 HLS 修复知识写成可执行契约，并用本任务的失败轨迹阻止无效修改；在 94 个 HLS-Eval 任务上报告同一候选的仿真且综合 pass@1 为 58.9%（对照 41.7%）。 [论文](https://arxiv.org/abs/2611.07324)
+- [MonteBianco](https://arxiv.org/abs/2612.04389)（2026） — 以验证门控的 Claude Code 流水线将香山昆明湖 MinimalConfig 从 Chisel 翻译为可读 SystemVerilog，并用模块级无界时序等价检查、Cheshire 集成与 Spike 锁步测试检查保真性。
+- [RTLuminate](https://arxiv.org/abs/2611.41490)（2026） — 从可信参考设计的仿真轨迹挖掘断言，由同一个本地小模型解释断言失败并迭代修复生成 RTL；依赖参考实现，不进行模型微调。
 - [Spec2RTL-Agent](https://arxiv.org/abs/2506.13905)（2025） — NVIDIA、Cadence 与 Georgia Tech 将复杂规格分解为实现计划，通过多 agent 生成和修正可综合 C++，再经 HLS 转换为 RTL。
 
 ## 验证、调试与设计数据查询
@@ -25,14 +27,19 @@ AI EDA 将模型接入芯片设计与验证，组织工具调用、设计上下�
 - [ARGUS](https://arxiv.org/abs/2611.26815)（2026-11-20，补录） — 从规格和 SVA 提取模块契约，按覆盖缺口密度选择聚类或局部修复，生成带黄金 scoreboard 的定向测试，并以形式证明支持不可达覆盖点排除。
 - [Back-to-the-Future (BTTF)](https://arxiv.org/abs/2610.06790)（2026） — 把仿真波形存入 SQLite，让 agent 根据自然语言查询信号，并关联对应版本的 RTL。
 - [ChipXplore](https://github.com/scale-lab/ChipXplore)（2025） — 把 PDK 库与物理设计数据分别组织成 SQL 和图数据库，支持自然语言查询和探索。
+- [EvoPath](https://arxiv.org/abs/2611.39308v2)（2026-11-29，补录） — 用多视图网表分析和 agent 记忆恢复 SRAM 功能意图，以差分仿真、SAT 证明与 SAT 引导 SPICE 检查晶体管级假路径；数字路径与模拟节点采用不同证据。
 - [GI-RTL-Fuzz](https://arxiv.org/abs/2610.38489)（2026） — 以 BNF 语法覆盖引导 LLM 生成 RTL，对 Verilator、Icarus Verilog 和 ModelSim 做差分测试，定位 lint 与仿真输出不一致。
+- [Gradus](https://arxiv.org/abs/2612.03410)（2026） — 将难命中的功能覆盖目标分解为契约约束的路径点，用仿真实现片段、局部 BMC 求解紧约束跳转，并将验证过的刺激片段存入 Kernel Memory 跨目标复用。
 - [GRODE-RTL](https://arxiv.org/abs/2611.25661)（2026） — 从可疑寄存器提取单时钟级扇入锥，将网表节点映射回源码并按依赖距离压缩上下文，帮助工具型 agent 修复跨代码区域的 RTL 故障。
+- [LASER](https://arxiv.org/abs/2612.02483)（2026-11-25，补录） — 让 LLM 引导触发缺陷测试的启发式变异，构造通过与失败执行谱，再以 SBFL 可疑度约束语义重排序，结合执行证据和代码语义定位 RTL 缺陷语句。
+- [LeanHardware](https://arxiv.org/abs/2612.05355v2)（2026） — 先执行 LeanSpec 模型并通过设计者反馈澄清规格，再将生成的 Verilog 确定性解析为 LeanRTL，构造 Lean 检查的精化证明；分别报告功能通过率与周期级、事务级证明完成率。
 - [MicroAssert](https://arxiv.org/abs/2611.24872)（2026） — 从 CPU RTL 识别微架构功能区域，以结构化契约生成局部与跨区域断言，再用形式证明及覆盖反馈扩展验证范围。
 - [QiMeng-TheoremV](https://arxiv.org/abs/2611.36857)（2026） — 通过 Yosys/RTLIL 到 Lean 4 的层次化翻译及 agent 提出的中间模型，将 RTL 与高层参考的等价证明拆成引理链，结合差分仿真筛选和证明反馈修订。
 - [RTLDetective](https://arxiv.org/abs/2611.31709)（2026） — 从 RTL 依赖图和失败波形提取线索，通过定向仿真干预定位可疑逻辑，再结合设计知识生成修复，并缓存跨轮上下文。
 - [RTLExplain](https://research.ibm.com/publications/rtlexplain-a-structured-approach-to-rtl-code-summarization-and-question-answering-for-medium-to-large-designs-using-llms--1)（2025） — IBM 为中大型 RTL 项目构建结构化知识库，结合 RAG 支持代码摘要、文档生成与设计问答。
 - [RTLREX](https://arxiv.org/abs/2611.10798)（2026-11-07，补录） — 从门级网表或真值表恢复高层 RTL，以工具辅助结构分析和语法代价改写压缩表示，并用独立等价检查验证全部输入行为。
 - [UCAgent](https://github.com/XS-MLVP/UCAgent)（2026） — 以分阶段检查和 Python 验证工具链组织 RTL 验证，连接 Picker、Toffee 与大模型。 [论文](https://arxiv.org/abs/2603.25768)
+- [VeriSegue](https://arxiv.org/abs/2611.38811)（2026-11-28，补录） — 将本地 RL 刺激生成与冻结云端 LLM 推理闭环连接，通过控制流进展触发切换，以切片、构造器合成及形式/轨迹反演进入深层状态，保留本地 RTL 与波形。
 
 ## 模拟与射频设计
 
@@ -67,3 +74,4 @@ AI EDA 将模型接入芯片设计与验证，组织工具调用、设计上下�
 - [PCBRouteAgent](https://chip-ai-agent.github.io/research/pcbrouteagent/)（2026） — 面向 PCB 布线的多模态 agent，将全局布线规划、KiCad 原生布线执行与反馈驱动重规划结合，并在 PCBWorld-Bench 上评估。 [论文](https://arxiv.org/abs/2611.08175)
 - [SiliconGym](https://arxiv.org/abs/2611.25658)（2026） — 以版本化工作区、执行预算和验收门控评分统一 RTL、testbench、PPA、仓库修复与 SoC 流程，支持状态化 RL 交互及开源和商业工具后端的配对评估。
 - [TuRTLe](https://github.com/HPAI-BSC/TuRTLe)（2025） — 统一多套 RTL 基准和 EDA 工具，覆盖语法、功能、等价、综合、PPA 与代码补全指标。 [论文](https://arxiv.org/abs/2504.01986)
+- [VeriPower](https://github.com/chipweaver/veripower)（2026） — 以共享需求和产物依赖协调设计、验证与 PPA 评估，让检查结论随实现版本更新；公开通用 coding-agent 插件，完整流程需要 Synopsys 工具、许可证和单元库。 [论文](https://arxiv.org/abs/2612.01084)

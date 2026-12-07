@@ -1,6 +1,7 @@
 ## Domain-specific Accelerators
 
 - [Atik](https://github.com/AhmedZeer/atik)（2026） — 开源 Rocket Chip RoCC 加速器，用共享定点 MAC mesh 执行矩阵乘和流式在线 softmax 注意力，在 FireSim 周期仿真中通过其基准测试，并单独报告 Sky130 版图面积。 [论文](https://arxiv.org/abs/2611.09522)
+- [AWS Trainium3SR](https://www.aboutamazon.com/news/aws/aws-trainium3sr-ai-inference-chip)（2026） — 将 Trainium3 与新 SRAM 芯片配合用于低延迟推理，结合 Ergo 模型展示模型–硬件协同设计；12 月 1 日进入有限预览，更多容量与模型适配仍在后续计划中。
 - [Cross-Domain Matrix Engine](https://arxiv.org/abs/2611.03503)（2026） — 让脉动阵列按操作重构为张量式归约，兼顾小规模信号处理矩阵和大规模 DNN 矩阵乘；结构在 Zynq-7020 FPGA 与 ASAP 7 nm 综合中验证。
 - [EdgeALM](https://arxiv.org/abs/2611.30216)（2026） — 联合音频语言模型量化、词表裁剪、卷积/矩阵计算分离和粗粒度 ISA，以 agent 递归优化软硬件，并在 Alveo U50 上验证音频到文本及流式音频推理。
 - [Etched](https://www.etched.com/) — 围绕大模型推理协同设计芯片、机架、互联和软件，介绍低电压推理与集群级内存方案。
