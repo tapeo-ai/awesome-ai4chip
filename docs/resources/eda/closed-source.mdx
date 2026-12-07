@@ -35,7 +35,7 @@ description: "商业 EDA 基础工具、AI 产品与芯片设计平台的官方�
 - [Siemens HyperLynx Agentic Toolkit](https://news.siemens.com/en-us/siemens-hyperlynx-agentic-toolkit/)（2026） — 以自然语言编排 SerDes、DDR、信号完整性和电源完整性仿真及结果分析；2026 年第四季度向选定客户提供早期访问。
 - [Siemens Questa One](https://www.siemens.com/en-us/products/ic/questa-one/) — 将 AI 辅助验证与 Agentic Toolkit 结合，覆盖验证规划、执行、调试与覆盖率分析。
 - [Siemens Solido AI](https://eda.sw.siemens.com/en-US/ic/solido/solido-generative-agentic-ai/) — 将生成式与 agentic AI 用于原理图、仿真、工艺变异感知验证、库表征和版图，并通过 Fuse 组织多工具工作流。
-- [Synopsys AgentEngineer / Autopilot](https://news.synopsys.com/2026-09-28-Synopsys-Powers-Autonomous-Engineering-with-a-Broad-Portfolio-of-Long-Horizon-Agents-and-Autopilot-Platform) — 面向跨阶段长流程工程任务的 agent 产品组合，计划于 2026 年底提供。 [AMD / Microsoft 实践](https://news.synopsys.com/2026-07-27-Synopsys-Advances-Agentic-AI-Chip-Design-with-AMD-and-Microsoft)
+- [Synopsys AgentEngineer / Autopilot](https://news.synopsys.com/2026-09-28-Synopsys-Powers-Autonomous-Engineering-with-a-Broad-Portfolio-of-Long-Horizon-Agents-and-Autopilot-Platform) — 面向跨阶段长流程工程任务的 agent 产品组合，计划于 2026 年底提供。 [AMD / Microsoft 实践](https://news.synopsys.com/2026-07-27-Synopsys-Advances-Agentic-AI-Chip-Design-with-AMD-and-Microsoft) 12 月 1 日展示以 NeMo Gym 后训练 Nemotron 的验证 agent，以及用 Eval Author 补充 AMS 测试的实践。 [技术进展](https://news.synopsys.com/2026-12-01-Synopsys-Showcases-Engineering-and-Design-Achievements-on-Anniversary-of-Strategic-Partnership-with-NVIDIA)
 - [Synopsys.ai](https://www.synopsys.com/ai/ai-powered-eda.html) — 包含设计空间、验证、测试和模拟设计优化等 AI 产品，连接 DSO.ai、VSO.ai、TSO.ai 与 ASO.ai。 [Copilot](https://news.synopsys.com/2025-09-03-Synopsys-Announces-Expanding-AI-Capabilities-for-its-Leading-EDA-Solutions)
 - [TI CCStudio Agentic AI](https://www.ti.com.cn/en-us/about-ti/newsroom/news-releases/2026/2026-11-10-ti-redefines-embedded-development-with-agentic-ai-in-its-ccstudio-ecosystem-empowering-engineers-to-accelerate-innovation)（2026） — 通过 MCP 注入 SDK 与器件上下文，将代码生成、外设配置、编译、烧录和实机调试接入嵌入式开发 agent；工具已可免费下载。
 - [UniVista Design Agent（UDA）](https://www.univista-isg.com/site/news_detail/402) — 围绕设计需求、RTL、验证和调试组织 AI 工作流，并与 EDA 工具衔接。
@@ -43,7 +43,7 @@ description: "商业 EDA 基础工具、AI 产品与芯片设计平台的官方�
 ### AI 芯片设计平台
 
 - [Agentrys Studio](https://agentrys.ai/solutions) — 提供多 agent 工作流构建、EDA 工具连接、评测迭代和团队部署能力。
-- [ChipAgents](https://chipagents.ai/) — 以 IC-star、工程知识和物理反馈组织数字与模拟设计验证；11 月 23 日宣布瑞萨扩大跨地区采用，PPA 优化 RTL 收敛与模拟设计属于下一阶段合作。 [瑞萨采用公告](https://chipagents.ai/newsroom/chipagents-renesas-ai-native-chip-design)
+- [ChipAgents](https://chipagents.ai/) — 以 IC-star、工程知识和物理反馈组织数字与模拟设计验证；11 月 23 日宣布瑞萨扩大跨地区采用，PPA 优化 RTL 收敛与模拟设计属于下一阶段合作。 [瑞萨采用公告](https://chipagents.ai/newsroom/chipagents-renesas-ai-native-chip-design) [模拟设计与行为模型生成/验证讲座](https://chipagents.ai/events/analog-design-webinar-2026)（12 月 1 日，回放需注册）
 - [Chipmind](https://www.chipmind.ai/) — 利用工程上下文与 EDA 工具协助 SoC 设计、集成和调试。
 - [ChipNexus NEX](https://docs.chipnexus.ai/) — 原 Primis AI 的商业芯片设计 agent 框架，支持命令行、协作模式及多工具编排。
 - [Cognichip](https://www.cognichip.ai/) — 面向半导体设计的 ACI 平台，将设计生成、修改、验证与优化纳入统一工作流。

@@ -1,7 +1,7 @@
 ---
 title: "Awesome AI4Chip"
 description: "AI for Chip 与 Chip / Infra Co-design 的论文、开源项目、产品、教程和环境示例。"
-updated: "2026-11-30"
+updated: "2026-12-07"
 ---
 
 ![AI4Chip 资源架构：模型、agents 与 harness、设计执行、评测、数据环境及芯片与基础设施协同设计](/assets/ai4chip-architecture.png)
@@ -20,14 +20,14 @@ updated: "2026-11-30"
 
 ## Latest
 
-- **2026-11-28** · [ChipArc](https://arxiv.org/abs/2611.37679) — 以确定性验证器接受或回退 RTL 修改，将已验证经验写入跨任务记忆，并单独验证 GCD/RSA 物理优化流程。
-- **2026-11-27** · [TileLang 0.1.16](https://github.com/tile-ai/tilelang/releases/tag/v0.1.16) — 正式发布 Ascend 950 PTO 后端与 VMI 向量化，扩展 CuTeDSL、并行编译和共享缓存，支持跨硬件 kernel 开发。
-- **2026-11-27** · [QiMeng-TheoremV](https://arxiv.org/abs/2611.36857) — 用 Yosys/RTLIL 到 Lean 4 的翻译和 agent 提出的中间模型，连接 RTL 与高层参考的功能等价证明。
-- **2026-11-26** · [SecRTL-Bench](https://github.com/QianPeng369/SecRTL-Bench) — 公开 IP 级安全检测、定位与修复框架，提供漏洞实例及功能/安全验证包，分别检查修复是否可运行和是否消除安全违例。
-- **2026-11-24** · [CPU-Eval](https://github.com/next-edge-ai-ishihara/cpu-eval) — 以六款 RISC-V CPU 的 339 项子模块生成任务覆盖三种 HDL，将候选装回 CPU 并对照 ISA 参考轨迹。
-- **2026-11-24** · [Diffusion Language Models on AIMC](https://arxiv.org/abs/2611.32223) — 研究延迟 token 确认与去噪预算的抗噪性；16 芯片 eFlash 集群混合测试把线性矩阵运算放在芯片、其余计算留在数字域。
-- **2026-11-23** · [ChipAgents × Renesas](https://chipagents.ai/newsroom/chipagents-renesas-ai-native-chip-design) — 宣布瑞萨在多地区工程团队扩大采用，结合工程知识和物理反馈推进设计验证；PPA 优化 RTL 收敛与模拟设计仍为下一阶段计划。
-- **2026-11-23** · [KernelShift](https://github.com/cmu-l3/kernel-shift) — 公开跨 Arm Neon/SVE/SVE2/SME2 的 99 项 kernel 评测与硬件反馈环境，要求正确性通过后再计速度，并揭示新矩阵指令适配难点。
+- **2026-12-04** · [AION](https://github.com/esl-epfl/aion_framework) — 让 agent 编写 IHP SG13G2 标准单元生成器，由宿主 DRC、LVS、可布线性与收益检查决定单元能否进入 RTL-to-GDS 流程。
+- **2026-12-04** · [LeanHardware](https://arxiv.org/abs/2612.05355v2) — 先用可执行 LeanSpec 和设计者反馈澄清意图，再将 Verilog 转为 LeanRTL，以精化证明连接规格与实现。
+- **2026-12-03** · [AWS Trainium Agentic Circuit Optimization](https://www.amazon.science/blog/aws-trainium4-delivers-the-full-value-of-4-bit-ai-with-almost-nothing-wasted) — 披露并行 agent 实验、形式验证及 EDA 功耗评估的电路优化闭环，并介绍计划于 2027 年下半年提供的 Trainium4 硬件量化。
+- **2026-12-03** · [KACoBench](https://arxiv.org/abs/2612.05286) — 以 203 项模型、模块和局部操作任务评测算法–kernel 联合优化，按任务质量或数值误差限定近似空间。
+- **2026-12-02** · [TSUMIKI](https://keio-csg.github.io/tsumiki/) — 本地模型输出 Python 版图意图，由编译布线和独立 GDS 验证完成执行；公开微调模型、代码与 SKY130 评测，并研究商业 PDK 迁移。
+- **2026-12-02** · [CUTLASS 4.9](https://github.com/NVIDIA/cutlass/releases/tag/v4.9.0) — 扩展 Rubin 同步与 Blackwell 分组低精度 GEMM，加入 Python profiler；动态 TMA 描述符竞争修复要求相关调用显式更新。
+- **2026-12-01** · [Synopsys × NVIDIA](https://news.synopsys.com/2026-12-01-Synopsys-Showcases-Engineering-and-Design-Achievements-on-Anniversary-of-Strategic-Partnership-with-NVIDIA) — 展示后训练 Nemotron 验证 agent 与 AMS 测试改进；厂商报告的 token 效率、UVM 覆盖通过率和仿真加速属于不同指标。
+- **2026-12-01** · [AWS Trainium3SR](https://www.aboutamazon.com/news/aws/aws-trainium3sr-ai-inference-chip) — 进入有限预览，将 Trainium3 与新 SRAM 芯片配合加速 Ergo 推理，更多模型与容量仍待后续扩展。
 
 ## 目录
 

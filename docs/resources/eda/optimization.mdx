@@ -9,6 +9,7 @@ description: "电路表示与性能预测、RTL 与逻辑优化、物理设计�
 
 - [Clock-Mesh GNN Surrogate](https://arxiv.org/abs/2611.01473)（2026） — 用图网络代理 SPICE，预测时钟网格在片上变异下的延迟、slew、skew 和功耗，并据此搜索缓冲方案。
 - [DeepGate4](https://github.com/zyzheng17/DeepGate4-ICLR-25)（2025） — 结合 GNN 编码器和稀疏图 Transformer，以门级和图级多任务监督学习大规模 AIG 的功能与结构表示。 [论文](https://arxiv.org/abs/2502.01681)
+- [L2P](https://arxiv.org/abs/2611.38565)（2026-11-28，补录） — 先从版图与寄生提取数据学习实现图和物理量，再用少量带 testbench 的版图后仿真标签对齐电路 QoR，减少模拟版图质量预测的昂贵监督需求。
 - [Multimodal Thermal Solver for 3DICs](https://doi.org/10.1109/MLCAD65511.2025.11189201)（2025） — UMD 与 Synopsys 结合分块热响应学习、多模态映射和线性叠加，预测不同芯片尺寸与功率分布下的热场。 [技术演讲](https://www.ieee-edps.com/archives/2025/c/0400chang.pdf)
 - [Pieceformer](https://arxiv.org/abs/2506.15907)（2025） — Georgia Tech 与 Cadence 结合消息传递、分区图 Transformer 和对比自监督学习，衡量网表相似性并复用设计划分经验。
 - [TRACE](https://github.com/zyzheng17/TRACE_DAC26)（2026） — 用按逻辑层级计算的 Transformer 编码 RTL 和网表，通过功能偏移预测与对比学习获得电路表示。 [论文](https://arxiv.org/abs/2509.21886) [数据](https://huggingface.co/datasets/zyzheng23/TRACE_dataset)
@@ -16,6 +17,7 @@ description: "电路表示与性能预测、RTL 与逻辑优化、物理设计�
 ## RTL & Logic Optimization
 
 - [ASPEN](https://research.nvidia.com/labs/electronic-design-automation/publication/deng2025aspen/)（2025） — Cornell、NVIDIA 与 UMD 让 LLM 提议和选择 e-graph 重写规则，再用 PPA 反馈搜索功能等价的 RTL 数据通路。 [论文](https://www.csl.cornell.edu/~zhiruz/pdfs/aspen-mlcad2025.pdf)
+- [Beyond Equivalence](https://arxiv.org/abs/2612.01783)（2026） — 将逐周期等价契约放宽为任务输入输出正确性，让 agent 搜索调度、访存顺序与架构；在固定工作负载上分别优化面积–运行时间、能耗与数据搬运代价。
 - [DiffScope](https://arxiv.org/abs/2611.27035)（2026） — 将候选的在线面积轨迹与基准 RTL 的完整综合轨迹配对，以校准下界提前停止无竞争力的综合运行，减少 agent RTL 搜索的评估开销而无需训练预测器。
 - [LLM-Assisted RTL Clock Gating](https://arxiv.org/abs/2611.29461)（2026-11-22，补录） — 按用户选择的 Idle、Typical 或 Peak 工作负载定位低效门控寄存器，由四类 agent 改写 RTL，仅接受等价且满足面积、时序约束的综合后降功耗改动。
 - [PRISM](https://arxiv.org/abs/2611.11051)（2026-11-08，补录） — 用综合结果训练成对排序奖励模型，结合不确定性与候选多样性分配 Design Compiler 调用预算，以编译和仿真筛选 LLM 改写并维护 PPA Pareto 档案。
@@ -25,6 +27,7 @@ description: "电路表示与性能预测、RTL 与逻辑优化、物理设计�
 ## Physical Design Optimization
 
 - [AgentDRC](https://arxiv.org/abs/2611.31876v2)（2026） — 用多模态几何特征和结构化空间关系过滤无关图形，协调四类 agent 修复 DRC，并以几何与语义约束复核；代码和任务计划在录用后开放。
+- [AION](https://github.com/esl-epfl/aion_framework)（2026） — 让 agent 用受约束 Python 原语生成 IHP SG13G2 定制标准单元，仅由宿主执行的 DRC、LVS、可布线性与收益检查决定是否扩充单元库，再进入 RTL-to-GDS 流程；论文报告流片设计的实现结果。 [论文](https://arxiv.org/abs/2612.07261)
 - [AlphaChip / Circuit Training](https://github.com/google-research/circuit_training) — 用分布式深度强化学习进行芯片宏单元布局，公开训练框架与 checkpoint。
 - [C3PO](https://research.nvidia.com/labs/electronic-design-automation/publication/lu2026aspdac/)（2026） — NVIDIA 以 GPU 可微优化联合处理时序、可布线性与线长，并在布局迭代中调整多目标权重。 [论文](https://hhsiao30.github.io/papers/yichen_apsdac26__Camera_Ready_eXpress.pdf)
 - [CROP](https://arxiv.org/abs/2507.02128)（2025） — Duke 与 Synopsys 将 RTL 分层摘要转成设计向量，检索相似电路的参数经验，再用 RAG 与 LLM 引导 EDA 流程调参。
@@ -37,6 +40,7 @@ description: "电路表示与性能预测、RTL 与逻辑优化、物理设计�
 - [GRADPlace](https://arxiv.org/abs/2611.27287)（2026-11-20，补录） — 把概率加权候选布线表示为随单元移动的线段，将静电布线目标的梯度传回单元坐标，以布线反馈改善可布通性。
 - [LEGO-Size](https://research.nvidia.com/labs/electronic-design-automation/publication/lu2025ispd/)（2025） — NVIDIA 对库单元序列进行专用 Transformer 自监督预训练和监督学习，再用 GPU 可微时序分析优化门尺寸。 [论文](https://research.nvidia.com/labs/electronic-design-automation/papers/yichen_LEGO_ispd25.pdf)
 - [OpenROAD AutoTuner](https://github.com/The-OpenROAD-Project/OpenROAD-flow-scripts/tree/master/tools/AutoTuner) — 通过分布式超参数搜索自动调节 RTL-to-GDS 流程参数，并收集 PPA 指标。
+- [Physics-Grounded Graph Agents for DRC](https://github.com/RainsunYe/DRC-Agent)（2026） — 用依赖图界定跨区域修复范围，检索验证过的成功与失败经验，再从兼容图选择联合修复组合；LLM 规划与确定性几何执行分离，提交前做全版图联合验证。 [论文](https://arxiv.org/abs/2612.05220)
 - [PILOT-Agent](https://arxiv.org/abs/2611.37032)（2026） — 把物理设计阶段配置前缀构成蒙特卡洛搜索树，由 LLM 提议、代理模型筛选和 Pareto 档案分配全流程执行预算，搜索干净且可行的多目标方案。
 - [qLevelPlace](https://arxiv.org/abs/2611.04019)（2026） — 将 RSFQ 电路的逻辑门与 splitter 分阶段布局，用时序感知的二次代价惩罚长互连；在基准电路上相对 qPlace 平均达到 2.65 倍时钟频率，并减少 51% 面积。
 - [Reverse Seam-Carving](https://github.com/ABKGroup/ReverseSeamcarving)（2026-11-21，补录） — 在固定芯片面积与利用率下预置贯穿核心的低密度空白带，以单次参考运行校准 SeamGain 参数选择，并在 OpenROAD/ASAP7 中评估布线后线长。 [论文](https://arxiv.org/abs/2611.28511)
