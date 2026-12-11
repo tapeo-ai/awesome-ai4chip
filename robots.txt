@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
-Disallow: /awesome-ai4chip/pr-preview/
-Sitemap: https://tapeo-ai.github.io/awesome-ai4chip/sitemap.xml
+Disallow: /awesome-ai-for-chip/pr-preview/
+Sitemap: https://tapeo-ai.github.io/awesome-ai-for-chip/sitemap.xml

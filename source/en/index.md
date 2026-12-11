@@ -1,12 +1,12 @@
 ---
-title: "Awesome AI4Chip"
+title: "Awesome AI for Chip"
 description: "Papers, open-source projects, products, tutorials and executable environments for AI for Chip and Chip / Infra Co-design."
-updated: "2026-12-07"
+updated: "2026-12-11"
 ---
 
-![AI4Chip research map](/assets/ai4chip-architecture.png)
+![AI for Chip research map](/assets/ai-for-chip-architecture.png)
 
-We will continue building Awesome AI4Chip into **the most comprehensive source of AI for Chip news and resources**, collecting papers, open-source projects, datasets, benchmarks, tools, products, and technical articles. The goal is to help readers from different backgrounds **quickly understand the field**: identify key problems and technical approaches, find learning material and reproducible projects, and follow research and industry developments.
+We will continue building Awesome AI for Chip into **the most comprehensive source of AI for Chip news and resources**, collecting papers, open-source projects, datasets, benchmarks, tools, products, and technical articles. The goal is to help readers from different backgrounds **quickly understand the field**: identify key problems and technical approaches, find learning material and reproducible projects, and follow research and industry developments.
 
 ## Where to Start
 
@@ -91,16 +91,12 @@ To study an accelerator's hardware and software together, continue with [Gemmini
 
 Thanks to everyone helping maintain this directory. Contributions of new work, corrections to links and descriptions, and executable environments are welcome.
 
-[![Contributors](https://contrib.rocks/image?repo=tapeo-ai/awesome-ai4chip&max=100)](https://github.com/tapeo-ai/awesome-ai4chip/graphs/contributors)
+[![Contributors](https://contrib.rocks/image?repo=tapeo-ai/awesome-ai-for-chip&max=100)](https://github.com/tapeo-ai/awesome-ai-for-chip/graphs/contributors)
 
 ## Community & Contact
 
-Star the repository, share it with colleagues, or [open a pull request](https://github.com/tapeo-ai/awesome-ai4chip/pulls) to add work and improve the content. Suggestions are also welcome through [Issues](https://github.com/tapeo-ai/awesome-ai4chip/issues).
+Star the repository, share it with colleagues, or [open a pull request](https://github.com/tapeo-ai/awesome-ai-for-chip/pulls) to add work and improve the content. Suggestions are also welcome through [Issues](https://github.com/tapeo-ai/awesome-ai-for-chip/issues).
 
 - Email: [dengjiaji@foxnmail.com](mailto:dengjiaji@foxnmail.com)
 - Personal GitHub: [Dengjiaji](https://github.com/Dengjiaji)
 - WeChat: `dengjiajicarl`. Please include your institution, name, and reason for connecting.
-
-Scan the code to join the AI4CHIP WeChat group and discuss research and engineering practice.
-
-<p align="center"><img src="/assets/ai4chip-qrcode.jpg" width="300" alt="AI4CHIP WeChat community QR code" /></p>

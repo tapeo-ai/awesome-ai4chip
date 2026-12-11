@@ -1,15 +1,15 @@
 # Contributors
 
 
-感谢每一位参与维护 Awesome AI4Chip 的朋友。
+感谢每一位参与维护 Awesome AI for Chip 的朋友。
 
-[![Contributors](https://contrib.rocks/image?repo=tapeo-ai/awesome-ai4chip&max=100)](https://github.com/tapeo-ai/awesome-ai4chip/graphs/contributors)
+[![Contributors](https://contrib.rocks/image?repo=tapeo-ai/awesome-ai-for-chip&max=100)](https://github.com/tapeo-ai/awesome-ai-for-chip/graphs/contributors)
 
 ## 一起完善这份目录
 
 发现值得收录的论文、项目、产品或教程，欢迎提交链接和简短介绍。修正描述、补充代码和数据入口、更新失效链接，以及贡献可执行环境，都能帮助大家更快找到有用的工作。
 
-[提交 Pull Request](https://github.com/tapeo-ai/awesome-ai4chip/pulls) · [提出建议](https://github.com/tapeo-ai/awesome-ai4chip/issues) · [查看所有贡献者](https://github.com/tapeo-ai/awesome-ai4chip/graphs/contributors)
+[提交 Pull Request](https://github.com/tapeo-ai/awesome-ai-for-chip/pulls) · [提出建议](https://github.com/tapeo-ai/awesome-ai-for-chip/issues) · [查看所有贡献者](https://github.com/tapeo-ai/awesome-ai-for-chip/graphs/contributors)
 
 
 ---
@@ -17,25 +17,25 @@
 # Contributors
 
 
-Thanks to everyone who contributes to Awesome AI4Chip.
+Thanks to everyone who contributes to Awesome AI for Chip.
 
-[![Contributors](https://contrib.rocks/image?repo=tapeo-ai/awesome-ai4chip&max=100)](https://github.com/tapeo-ai/awesome-ai4chip/graphs/contributors)
+[![Contributors](https://contrib.rocks/image?repo=tapeo-ai/awesome-ai-for-chip&max=100)](https://github.com/tapeo-ai/awesome-ai-for-chip/graphs/contributors)
 
 ## Help improve the directory
 
 Found a useful paper, project, product or tutorial? Share its link and a short description. Corrections, code and dataset links, fixes for broken links, and executable environments all help readers find useful work.
 
-[Open a pull request](https://github.com/tapeo-ai/awesome-ai4chip/pulls) · [Suggest an addition](https://github.com/tapeo-ai/awesome-ai4chip/issues) · [View all contributors](https://github.com/tapeo-ai/awesome-ai4chip/graphs/contributors)
+[Open a pull request](https://github.com/tapeo-ai/awesome-ai-for-chip/pulls) · [Suggest an addition](https://github.com/tapeo-ai/awesome-ai-for-chip/issues) · [View all contributors](https://github.com/tapeo-ai/awesome-ai-for-chip/graphs/contributors)
 
 
 ---
 
-# Awesome AI4Chip
+# Awesome AI for Chip
 
 
-![AI4Chip research map](/assets/ai4chip-architecture.png)
+![AI for Chip research map](/assets/ai-for-chip-architecture.png)
 
-We will continue building Awesome AI4Chip into **the most comprehensive source of AI for Chip news and resources**, collecting papers, open-source projects, datasets, benchmarks, tools, products, and technical articles. The goal is to help readers from different backgrounds **quickly understand the field**: identify key problems and technical approaches, find learning material and reproducible projects, and follow research and industry developments.
+We will continue building Awesome AI for Chip into **the most comprehensive source of AI for Chip news and resources**, collecting papers, open-source projects, datasets, benchmarks, tools, products, and technical articles. The goal is to help readers from different backgrounds **quickly understand the field**: identify key problems and technical approaches, find learning material and reproducible projects, and follow research and industry developments.
 
 ## Where to Start
 
@@ -120,19 +120,15 @@ To study an accelerator's hardware and software together, continue with [Gemmini
 
 Thanks to everyone helping maintain this directory. Contributions of new work, corrections to links and descriptions, and executable environments are welcome.
 
-[![Contributors](https://contrib.rocks/image?repo=tapeo-ai/awesome-ai4chip&max=100)](https://github.com/tapeo-ai/awesome-ai4chip/graphs/contributors)
+[![Contributors](https://contrib.rocks/image?repo=tapeo-ai/awesome-ai-for-chip&max=100)](https://github.com/tapeo-ai/awesome-ai-for-chip/graphs/contributors)
 
 ## Community & Contact
 
-Star the repository, share it with colleagues, or [open a pull request](https://github.com/tapeo-ai/awesome-ai4chip/pulls) to add work and improve the content. Suggestions are also welcome through [Issues](https://github.com/tapeo-ai/awesome-ai4chip/issues).
+Star the repository, share it with colleagues, or [open a pull request](https://github.com/tapeo-ai/awesome-ai-for-chip/pulls) to add work and improve the content. Suggestions are also welcome through [Issues](https://github.com/tapeo-ai/awesome-ai-for-chip/issues).
 
 - Email: [dengjiaji@foxnmail.com](mailto:dengjiaji@foxnmail.com)
 - Personal GitHub: [Dengjiaji](https://github.com/Dengjiaji)
 - WeChat: `dengjiajicarl`. Please include your institution, name, and reason for connecting.
-
-Scan the code to join the AI4CHIP WeChat group and discuss research and engineering practice.
-
-<p align="center"><img src="/assets/ai4chip-qrcode.jpg" width="300" alt="AI4CHIP WeChat community QR code" /></p>
 
 
 ---
@@ -601,7 +597,7 @@ Tools for simulation and debug, synthesis and physical implementation, timing an
 # EDA 101
 
 
-Working on AI4Chip starts with understanding what a model changes, how tools check that change, and which later stages it affects. This page connects the digital ASIC flow to its software and artifacts, with a separate starting point for analog circuits.
+Working on AI for Chip starts with understanding what a model changes, how tools check that change, and which later stages it affects. This page connects the digital ASIC flow to its software and artifacts, with a separate starting point for analog circuits.
 
 ## From Specification to Tapeout
 
@@ -895,12 +891,12 @@ Covers circuit representation and performance prediction, RTL and logic optimiza
 
 ---
 
-# Awesome AI4Chip
+# Awesome AI for Chip
 
 
-![AI4Chip 资源架构：模型、agents 与 harness、设计执行、评测、数据环境及芯片与基础设施协同设计](/assets/ai4chip-architecture.png)
+![AI for Chip 资源架构：模型、agents 与 harness、设计执行、评测、数据环境及芯片与基础设施协同设计](/assets/ai-for-chip-architecture.png)
 
-我们会持续把 Awesome AI4Chip 建设成**最全面的 AI for Chip 资讯与资源入口**，持续整理论文、开源项目、数据集、评测、工具产品和技术文章，帮助不同背景的读者**快速建立认知**：了解关键问题与技术路线，找到入门材料和可复现的项目，跟进研究与产业进展。
+我们会持续把 Awesome AI for Chip 建设成**最全面的 AI for Chip 资讯与资源入口**，持续整理论文、开源项目、数据集、评测、工具产品和技术文章，帮助不同背景的读者**快速建立认知**：了解关键问题与技术路线，找到入门材料和可复现的项目，跟进研究与产业进展。
 
 ## 从哪里开始
 
@@ -985,19 +981,15 @@ Covers circuit representation and performance prediction, RTL and logic optimiza
 
 感谢每一位参与维护的朋友。欢迎补充新工作、修正链接和描述，或贡献可执行环境。
 
-[![Contributors](https://contrib.rocks/image?repo=tapeo-ai/awesome-ai4chip&max=100)](https://github.com/tapeo-ai/awesome-ai4chip/graphs/contributors)
+[![Contributors](https://contrib.rocks/image?repo=tapeo-ai/awesome-ai-for-chip&max=100)](https://github.com/tapeo-ai/awesome-ai-for-chip/graphs/contributors)
 
 ## 交流与联系
 
-欢迎 **Star / 分享 / 提 PR**。可以通过 [Pull requests](https://github.com/tapeo-ai/awesome-ai4chip/pulls) 补充工作、修正内容，或通过 [Issues](https://github.com/tapeo-ai/awesome-ai4chip/issues) 提出建议。
+欢迎 **Star / 分享 / 提 PR**。可以通过 [Pull requests](https://github.com/tapeo-ai/awesome-ai-for-chip/pulls) 补充工作、修正内容，或通过 [Issues](https://github.com/tapeo-ai/awesome-ai-for-chip/issues) 提出建议。
 
 - 邮箱：[dengjiaji@foxnmail.com](mailto:dengjiaji@foxnmail.com)
 - 个人 GitHub：[Dengjiaji](https://github.com/Dengjiaji)
 - 微信：`dengjiajicarl`，添加时请备注「机构 + 姓名 + 来意」。
-
-欢迎扫码加入 AI4CHIP 微信交流群，一起交流相关研究与工程实践。
-
-<p align="center"><img src="/assets/ai4chip-qrcode.jpg" width="300" alt="AI4CHIP 微信交流群二维码" /></p>
 
 
 ---
@@ -1466,7 +1458,7 @@ AI EDA 将模型接入芯片设计与验证，组织工具调用、设计上下�
 # EDA 101
 
 
-做 AI4Chip，先要知道模型改动的对象是什么、工具如何检查它、结果会影响后面的哪个环节。这一页以数字 ASIC 为主线，把设计流程、软件和产物放在一起；模拟电路另列一条入门路径。
+做 AI for Chip，先要知道模型改动的对象是什么、工具如何检查它、结果会影响后面的哪个环节。这一页以数字 ASIC 为主线，把设计流程、软件和产物放在一起；模拟电路另列一条入门路径。
 
 ## 从 Specification 到 Tapeout
 
