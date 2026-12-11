@@ -25,7 +25,7 @@ concurrency:
 jobs:
   publish:
     if: >-
-      github.repository == 'tapeo-ai/awesome-ai4chip' &&
+      github.repository == 'tapeo-ai/awesome-ai-for-chip' &&
       (github.event_name == 'pull_request_target' || github.event.workflow_run.conclusion == 'success')
     runs-on: ubuntu-latest
     timeout-minutes: 20
@@ -36,7 +36,7 @@ jobs:
       - name: Check out only the trusted publisher from main
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
-          repository: tapeo-ai/awesome-ai4chip
+          repository: tapeo-ai/awesome-ai-for-chip
           ref: main
           path: trusted
           persist-credentials: false

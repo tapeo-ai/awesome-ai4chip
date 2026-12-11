@@ -1,15 +1,15 @@
 {
   "$schema": "https://mintlify.com/docs.json",
   "theme": "mint",
-  "name": "Awesome AI4Chip",
+  "name": "Awesome AI for Chip",
   "description": "AI Model、EDA 与 Chip for AI 的研究目录、学习路径和环境示例。",
   "colors": {
     "primary": "#596B55",
     "light": "#B67E62",
     "dark": "#445640"
   },
-  "logo": "/assets/awesome-ai4chip-logo.png",
-  "favicon": "/assets/awesome-ai4chip-logo.png",
+  "logo": "/assets/awesome-ai-for-chip-logo.png",
+  "favicon": "/assets/awesome-ai-for-chip-logo.png",
   "navigation": {
     "languages": [
       {

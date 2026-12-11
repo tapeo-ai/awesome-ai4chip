@@ -32,7 +32,7 @@ export async function prepareDocs() {
   await mkdir(publicDir, { recursive: true });
   await mkdir(join(publicDir, 'assets'), { recursive: true });
   const publicAssets = [
-    'awesome-ai4chip-logo.png', 'ai4chip-architecture.png', 'eda-design-flow.svg', 'ai4chip-qrcode.jpg',
+    'awesome-ai-for-chip-logo.png', 'ai-for-chip-architecture.png', 'eda-design-flow.svg',
     'eda-101/verdi-debug.jpg', 'eda-101/innovus-berkeley-layout.png',
     'eda-101/openroad-ibex-gui.webp', 'eda-101/calibre-rve-soft-checks.jpg',
     'eda-101/xschem-ngspice.png', 'eda-101/openlane-asic-flow.webp',
@@ -50,7 +50,7 @@ export async function prepareDocs() {
   const sources = {};
   const texts = [];
   const urls = [];
-  const list = ['# Awesome AI4Chip', '', '> AI for Chip 与 Chip / Infra Co-design 的研究、工具与实践目录。', '', '## Pages', ''];
+  const list = ['# Awesome AI for Chip', '', '> AI for Chip 与 Chip / Infra Co-design 的研究、工具与实践目录。', '', '## Pages', ''];
   for (const file of (await filesIn(outputDir)).filter(f => f.endsWith('.mdx')).sort()) {
     const slug = relative(outputDir, file).replace(/\\/g, '/').replace(/\.mdx$/, '');
     const content = await readFile(file, 'utf8');

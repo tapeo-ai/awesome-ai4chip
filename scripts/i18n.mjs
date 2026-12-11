@@ -1,7 +1,7 @@
 export const labels = {
   zh: {
     skip: '跳到内容', preview: 'PR 预览', production: '查看正式站点 ↗', home: '首页',
-    search: '搜索资源、工具、环境…', searchTitle: '搜索 Awesome AI4Chip', searchLabel: '搜索本站',
+    search: '搜索资源、工具、环境…', searchTitle: '搜索 Awesome AI for Chip', searchLabel: '搜索本站',
     searchClose: '关闭搜索', searchError: '搜索索引暂不可用，请从目录浏览。',
     menuOpen: '打开目录', menuClose: '关闭目录', directory: '目录', contribute: '在 GitHub 上参与维护 ↗',
     resources: '项资源', environments: '个可执行环境', edit: '编辑此页 ↗',
@@ -10,7 +10,7 @@ export const labels = {
   },
   en: {
     skip: 'Skip to content', preview: 'PR preview', production: 'View the live site ↗', home: 'Home',
-    search: 'Search resources, tools, environments…', searchTitle: 'Search Awesome AI4Chip', searchLabel: 'Search this site',
+    search: 'Search resources, tools, environments…', searchTitle: 'Search Awesome AI for Chip', searchLabel: 'Search this site',
     searchClose: 'Close search', searchError: 'Search is unavailable. Please browse the directory.',
     menuOpen: 'Open directory', menuClose: 'Close directory', directory: 'Directory', contribute: 'Contribute on GitHub ↗',
     resources: 'resources', environments: 'executable environments', edit: 'Edit this page ↗',

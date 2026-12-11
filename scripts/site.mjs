@@ -1,6 +1,6 @@
-export const repoUrl = 'https://github.com/tapeo-ai/awesome-ai4chip';
+export const repoUrl = 'https://github.com/tapeo-ai/awesome-ai-for-chip';
 export const siteUrl = 'https://tapeo-ai.github.io';
-export const productionBase = '/awesome-ai4chip/';
+export const productionBase = '/awesome-ai-for-chip/';
 export function normalizeBase(value = productionBase) {
   if (!/^\/(?:[a-zA-Z0-9_-]+\/)*$/.test(value)) {
     throw new Error(`Invalid SITE_BASE: ${value}. Use a leading and trailing slash.`);

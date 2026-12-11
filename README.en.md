@@ -1,12 +1,12 @@
-<h1 align="center"><img src="assets/awesome-ai4chip-logo.png" width="40" height="40" align="absmiddle" alt="AI4Chip logo"> Awesome AI4Chip</h1>
+<h1 align="center"><img src="assets/awesome-ai-for-chip-logo.png" width="40" height="40" align="absmiddle" alt="AI for Chip logo"> Awesome AI for Chip</h1>
 
 <p align="center"><a href="README.md">中文</a> · <strong>English</strong></p>
 
-![AI4Chip research map](assets/ai4chip-architecture.png)
+![AI for Chip research map](assets/ai-for-chip-architecture.png)
 
 <!-- intro:start -->
 
-We will continue building Awesome AI4Chip into **the most comprehensive source of AI for Chip news and resources**, collecting papers, open-source projects, datasets, benchmarks, tools, products, and technical articles. The goal is to help readers from different backgrounds **quickly understand the field**: identify key problems and technical approaches, find learning material and reproducible projects, and follow research and industry developments.
+We will continue building Awesome AI for Chip into **the most comprehensive source of AI for Chip news and resources**, collecting papers, open-source projects, datasets, benchmarks, tools, products, and technical articles. The goal is to help readers from different backgrounds **quickly understand the field**: identify key problems and technical approaches, find learning material and reproducible projects, and follow research and industry developments.
 
 ## Where to Start
 
@@ -22,11 +22,11 @@ We will continue building Awesome AI4Chip into **the most comprehensive source o
 
 <!-- website-link:start -->
 
-**[Online docs](https://tapeo-ai.github.io/awesome-ai4chip/en/)** · [Guide](#guide)
+**[Online docs](https://tapeo-ai.github.io/awesome-ai-for-chip/en/)** · [Guide](#guide)
 
 <!-- website-link:end -->
 
-<sub>Updated on December 7, 2026.</sub>
+<sub>Updated on December 11, 2026.</sub>
 
 ## Latest
 
@@ -109,20 +109,16 @@ To study an accelerator's hardware and software together, continue with [Gemmini
 
 Thanks to everyone helping maintain this directory. Contributions of new work, corrections to links and descriptions, and executable environments are welcome.
 
-[![Contributors](https://contrib.rocks/image?repo=tapeo-ai/awesome-ai4chip&max=100)](https://github.com/tapeo-ai/awesome-ai4chip/graphs/contributors)
+[![Contributors](https://contrib.rocks/image?repo=tapeo-ai/awesome-ai-for-chip&max=100)](https://github.com/tapeo-ai/awesome-ai-for-chip/graphs/contributors)
 
 <!-- community:start -->
 
 ## Community & Contact
 
-Star the repository, share it with colleagues, or [open a pull request](https://github.com/tapeo-ai/awesome-ai4chip/pulls) to add work and improve the content. Suggestions are also welcome through [Issues](https://github.com/tapeo-ai/awesome-ai4chip/issues).
+Star the repository, share it with colleagues, or [open a pull request](https://github.com/tapeo-ai/awesome-ai-for-chip/pulls) to add work and improve the content. Suggestions are also welcome through [Issues](https://github.com/tapeo-ai/awesome-ai-for-chip/issues).
 
 - Email: [dengjiaji@foxnmail.com](mailto:dengjiaji@foxnmail.com)
 - Personal GitHub: [Dengjiaji](https://github.com/Dengjiaji)
 - WeChat: `dengjiajicarl`. Please include your institution, name, and reason for connecting.
-
-Scan the code to join the AI4CHIP WeChat group and discuss research and engineering practice.
-
-<p align="center"><img src="assets/ai4chip-qrcode.jpg" width="300" alt="AI4CHIP WeChat community QR code"></p>
 
 <!-- community:end -->

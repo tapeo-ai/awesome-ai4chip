@@ -64,7 +64,7 @@ const updated = doc.data.updated && new Intl.DateTimeFormat(locale === 'en' ? 'e
           {prev ? <a href={`${base}${pagePath(prev)}`}><small>{t.previous}</small><span>{titleMap[prev]}</span></a> : <span />}
           {next && <a href={`${base}${pagePath(next)}`}><small>{t.next}</small><span>{titleMap[next]}</span></a>}
         </nav>
-        <p class="site-note">Awesome AI4Chip <span>{t.note}</span></p>
+        <p class="site-note">Awesome AI for Chip <span>{t.note}</span></p>
       </footer>
     </main>
     {!isHarbor && <aside class="table-of-contents" aria-label={t.toc}>

@@ -38,7 +38,7 @@ npm run preview
 
 `npm run dev` 支持编辑预览。搜索索引在构建时生成，检查搜索时使用 `npm run build` 后的 `npm run preview`。
 
-生产站为 `https://tapeo-ai.github.io/awesome-ai4chip/`。PR 每次更新通过检查后发布到 `/awesome-ai4chip/pr-preview/<编号>/`，地址显示在发布 workflow 的 Summary；合并到 `main` 后更新生产站。PR 关闭时自动移除对应预览。GitHub Pages 的 Source 设为 GitHub Actions，无需额外 secret。
+生产站为 `https://tapeo-ai.github.io/awesome-ai-for-chip/`。PR 每次更新通过检查后发布到 `/awesome-ai-for-chip/pr-preview/<编号>/`，地址显示在发布 workflow 的 Summary；合并到 `main` 后更新生产站。PR 关闭时自动移除对应预览。GitHub Pages 的 Source 设为 GitHub Actions，无需额外 secret。
 
 正文使用普通 Markdown 和少量 YAML frontmatter，文件扩展名为 `.mdx`。必填 `title`、`description`，正文从 H2 开始；站内链接使用 `/resources/...` 等根路径，构建自动加上生产或 PR 预览的路径前缀。新增页面时确保 `docs/docs.json` 导航和相对链接检查通过。
 
@@ -50,7 +50,7 @@ Latest 保留少量近期工作，写清发布或修订日期，按日期倒序�
 
 中英文资源条目保持相同的项目名称、顺序和外部链接；翻译说明文字和标题。英文正文的站内链接指向 `/en/`。每次新增或修改内容同步更新对应语言，CI 检查页面配对和外部链接一致性。环境示例使用 `README.md` / `README.en.md`，代码、配置和原始任务说明共用一份。
 
-`assets/ai4chip-qrcode.jpg` 是文末居中展示的微信群二维码；更新时替换同名图片。联系方式维护在 README 的 Community 区域，保留个人微信号以便群二维码失效后联系。
+联系方式维护在 README 的 Community 区域，保留个人微信号。已移除过期的微信群二维码，不再发布该图片或扫码文案。
 
 Contributors 使用 GitHub 贡献记录生成的头像图，并链接到仓库贡献者列表，无需手工维护名单。
 
@@ -67,7 +67,7 @@ Contributors 使用 GitHub 贡献记录生成的头像图，并链接到仓库�
 - Benchmark：功能、验证、PPA、仓库任务、端到端设计及模拟电路评测。
 - Open Source / Closed Source：开源 EDA 软件和商业 EDA 产品，以官方项目、产品文档和技术材料为入口。
 - Chip for AI：Hardware-aware ML、DSE、DSA 和 Kernel Optimization；CIM 属于 DSA，架构与集群模拟、映射和性能建模服务于 DSE。
-- Guide：精选与 AI4Chip 直接相关的综述、课程和实践入口，写清适合谁、阅读顺序、每份材料解决什么问题，以及可继续深入的资料；不收泛用 LLM 课程，不硬凑材料数量。
+- Guide：精选与 AI for Chip 直接相关的综述、课程和实践入口，写清适合谁、阅读顺序、每份材料解决什么问题，以及可继续深入的资料；不收泛用 LLM 课程，不硬凑材料数量。
 
 团队自己的公开工作按用途放入对应分类；可复用的任务示例放入 `env/examples/`。
 

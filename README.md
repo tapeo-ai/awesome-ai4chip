@@ -1,12 +1,12 @@
-<h1 align="center"><img src="assets/awesome-ai4chip-logo.png" width="40" height="40" align="absmiddle" alt="AI4Chip logo"> Awesome AI4Chip</h1>
+<h1 align="center"><img src="assets/awesome-ai-for-chip-logo.png" width="40" height="40" align="absmiddle" alt="AI for Chip logo"> Awesome AI for Chip</h1>
 
 <p align="center"><strong>中文</strong> · <a href="README.en.md">English</a></p>
 
-![AI4Chip 资源架构：模型、agents 与 harness、设计执行、评测、数据环境及芯片与基础设施协同设计](assets/ai4chip-architecture.png)
+![AI for Chip 资源架构：模型、agents 与 harness、设计执行、评测、数据环境及芯片与基础设施协同设计](assets/ai-for-chip-architecture.png)
 
 <!-- intro:start -->
 
-我们会持续把 Awesome AI4Chip 建设成**最全面的 AI for Chip 资讯与资源入口**，持续整理论文、开源项目、数据集、评测、工具产品和技术文章，帮助不同背景的读者**快速建立认知**：了解关键问题与技术路线，找到入门材料和可复现的项目，跟进研究与产业进展。
+我们会持续把 Awesome AI for Chip 建设成**最全面的 AI for Chip 资讯与资源入口**，持续整理论文、开源项目、数据集、评测、工具产品和技术文章，帮助不同背景的读者**快速建立认知**：了解关键问题与技术路线，找到入门材料和可复现的项目，跟进研究与产业进展。
 
 ## 从哪里开始
 
@@ -22,11 +22,11 @@
 
 <!-- website-link:start -->
 
-**[在线文档](https://tapeo-ai.github.io/awesome-ai4chip/)** · [Guide](#guide)
+**[在线文档](https://tapeo-ai.github.io/awesome-ai-for-chip/)** · [Guide](#guide)
 
 <!-- website-link:end -->
 
-<sub>更新于 2026 年 12 月 7 日。</sub>
+<sub>更新于 2026 年 12 月 11 日。</sub>
 
 ## Latest
 
@@ -109,20 +109,16 @@
 
 感谢每一位参与维护的朋友。欢迎补充新工作、修正链接和描述，或贡献可执行环境。
 
-[![Contributors](https://contrib.rocks/image?repo=tapeo-ai/awesome-ai4chip&max=100)](https://github.com/tapeo-ai/awesome-ai4chip/graphs/contributors)
+[![Contributors](https://contrib.rocks/image?repo=tapeo-ai/awesome-ai-for-chip&max=100)](https://github.com/tapeo-ai/awesome-ai-for-chip/graphs/contributors)
 
 <!-- community:start -->
 
 ## 交流与联系
 
-欢迎 **Star / 分享 / 提 PR**。可以通过 [Pull requests](https://github.com/tapeo-ai/awesome-ai4chip/pulls) 补充工作、修正内容，或通过 [Issues](https://github.com/tapeo-ai/awesome-ai4chip/issues) 提出建议。
+欢迎 **Star / 分享 / 提 PR**。可以通过 [Pull requests](https://github.com/tapeo-ai/awesome-ai-for-chip/pulls) 补充工作、修正内容，或通过 [Issues](https://github.com/tapeo-ai/awesome-ai-for-chip/issues) 提出建议。
 
 - 邮箱：[dengjiaji@foxnmail.com](mailto:dengjiaji@foxnmail.com)
 - 个人 GitHub：[Dengjiaji](https://github.com/Dengjiaji)
 - 微信：`dengjiajicarl`，添加时请备注「机构 + 姓名 + 来意」。
-
-欢迎扫码加入 AI4CHIP 微信交流群，一起交流相关研究与工程实践。
-
-<p align="center"><img src="assets/ai4chip-qrcode.jpg" width="300" alt="AI4CHIP 微信交流群二维码"></p>
 
 <!-- community:end -->

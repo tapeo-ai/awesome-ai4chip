@@ -4,7 +4,7 @@ import { normalizeBase, pagePath, withBase, localeOf, localizedSlug, isResourceC
 import { pageRedirects } from './redirects.mjs';
 
 test('site URLs preserve queries and fragments under production and PR prefixes', () => {
-  for (const base of ['/', '/awesome-ai4chip/', '/awesome-ai4chip/pr-preview/18/']) {
+  for (const base of ['/', '/awesome-ai-for-chip/', '/awesome-ai-for-chip/pr-preview/18/']) {
     assert.equal(withBase('/resources/models/llm?mode=all#监督微调', base), `${base}resources/models/llm/?mode=all#监督微调`);
     assert.equal(withBase('/assets/logo.png', base), `${base}assets/logo.png`);
     assert.equal(withBase('/environments/index', base), `${base}environments/`);
@@ -32,7 +32,7 @@ test('base and nested index normalization', () => {
 });
 
 test('moved pages redirect to the matching language under production and PR prefixes', () => {
-  for (const base of ['/', '/awesome-ai4chip/', '/awesome-ai4chip/pr-preview/18/']) {
+  for (const base of ['/', '/awesome-ai-for-chip/', '/awesome-ai-for-chip/pr-preview/18/']) {
     const redirects = pageRedirects(base);
     assert.equal(redirects['/resources/models/llm'], `${base}resources/ai-model/training/`);
     assert.equal(redirects['/en/resources/agents'], `${base}en/resources/eda/ai-eda/`);

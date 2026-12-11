@@ -61,7 +61,7 @@ test('Markdown link parsing ignores code and handles balanced parentheses and ti
 });
 
 test('site resolves base paths, trailing slashes, Chinese anchors, downloads and Pagefind assets', async (t) => {
-  const base = '/awesome-ai4chip/pr-preview/17/';
+  const base = '/awesome-ai-for-chip/pr-preview/17/';
   const root = await fixture(t, {
     'index.html': `<a href="${base}guide/#%E4%B8%AD%E6%96%87">Guide</a><a href="${base.slice(0, -1)}">Home</a><a href="${base}plain.html#part">File</a><script src="${base}pagefind/pagefind-ui.js"></script><a href="mailto:mail@example.com">Email</a><a href="#">Empty</a>`,
     'guide/index.html': `<h2 id="中文">中文</h2><a href="../downloads/task%20config.toml?download=1&amp;mode=raw">Download</a><img src="../assets/map.svg"><a href="#中文">Here</a>`,
@@ -77,11 +77,11 @@ test('site resolves base paths, trailing slashes, Chinese anchors, downloads and
 
 test('site catches wrong base, broken generated downloads, and missing anchors', async (t) => {
   const root = await fixture(t, {
-    'index.html': '<img src="/assets/map.png"><a href="/awesome-ai4chip/guide/">Wrong preview base</a><a href="environments/downloads/missing.py">Missing</a><a href="#missing">Anchor</a>',
+    'index.html': '<img src="/assets/map.png"><a href="/awesome-ai-for-chip/guide/">Wrong preview base</a><a href="environments/downloads/missing.py">Missing</a><a href="#missing">Anchor</a>',
     'assets/map.png': 'fixture',
     'guide/index.html': '<h1>Guide</h1>',
   });
-  const result = await checkSite({ distDir: root, base: '/awesome-ai4chip/pr-preview/17/' });
+  const result = await checkSite({ distDir: root, base: '/awesome-ai-for-chip/pr-preview/17/' });
   assert.equal(result.errors.filter((error) => error.includes('outside SITE_BASE')).length, 2);
   assert.ok(result.errors.some((error) => error.includes('missing.py') && error.includes('does not exist')));
   assert.ok(result.errors.some((error) => error.includes('anchor #missing')));
@@ -94,8 +94,8 @@ test('site supports root deployment and does not inspect executable script text'
   });
   assert.deepEqual((await checkSite({ distDir: root, base: '/' })).errors, []);
   assert.deepEqual(htmlReferences('<img data-src="/lazy" src="/map.png">'), [{ attribute: 'src', url: '/map.png' }]);
-  assert.equal(normalizeSiteBase('/awesome-ai4chip'), '/awesome-ai4chip/');
-  assert.throws(() => normalizeSiteBase('awesome-ai4chip'));
+  assert.equal(normalizeSiteBase('/awesome-ai-for-chip'), '/awesome-ai-for-chip/');
+  assert.throws(() => normalizeSiteBase('awesome-ai-for-chip'));
   assert.throws(() => normalizeSiteBase('/a/../b/'));
 });
 

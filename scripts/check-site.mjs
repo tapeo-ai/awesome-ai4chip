@@ -5,7 +5,7 @@ import { fileURLToPath } from 'node:url';
 const projectRoot = fileURLToPath(new URL('../', import.meta.url));
 const external = (value) => /^(?:[a-z][a-z\d+.-]*:|\/\/)/i.test(value);
 
-export function normalizeSiteBase(value = '/awesome-ai4chip/') {
+export function normalizeSiteBase(value = '/awesome-ai-for-chip/') {
   if (!value.startsWith('/') || /[?#\\]/.test(value) || value.includes('//') || value.split('/').some((part) => part === '.' || part === '..')) {
     throw new Error(`SITE_BASE must be an absolute URL path: ${value}`);
   }
@@ -73,7 +73,7 @@ async function targetFile(distDir, relative) {
   return null;
 }
 
-export async function checkSite({ distDir = path.join(projectRoot, 'dist'), base = process.env.SITE_BASE ?? '/awesome-ai4chip/' } = {}) {
+export async function checkSite({ distDir = path.join(projectRoot, 'dist'), base = process.env.SITE_BASE ?? '/awesome-ai-for-chip/' } = {}) {
   distDir = path.resolve(distDir);
   base = normalizeSiteBase(base);
   const files = await filesUnder(distDir);

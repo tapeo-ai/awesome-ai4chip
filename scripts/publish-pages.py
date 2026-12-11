@@ -26,9 +26,9 @@ import zipfile
 from dataclasses import dataclass
 
 
-REPOSITORY = "tapeo-ai/awesome-ai4chip"
+REPOSITORY = "tapeo-ai/awesome-ai-for-chip"
 WORKFLOW = ".github/workflows/docs-build.yml"
-BASE_URL = "https://tapeo-ai.github.io/awesome-ai4chip/"
+BASE_URL = "https://tapeo-ai.github.io/awesome-ai-for-chip/"
 MAX_ARCHIVE = 100 * 1024 * 1024
 MAX_SITE = 250 * 1024 * 1024
 MAX_COMBINED = 800 * 1024 * 1024
@@ -64,7 +64,7 @@ class API:
                 "Authorization": f"Bearer {self.token}",
                 "Accept": "application/vnd.github+json",
                 "X-GitHub-Api-Version": "2022-11-28",
-                "User-Agent": "awesome-ai4chip-pages",
+                "User-Agent": "awesome-ai-for-chip-pages",
             },
         )
 
@@ -356,7 +356,7 @@ def assemble(directory, site, target):
     if not (directory / "index.html").exists():
         (directory / "index.html").write_text(
             '<!doctype html><html lang="en"><meta charset="utf-8">'
-            '<title>Awesome AI4Chip</title><h1>Awesome AI4Chip</h1>'
+            '<title>Awesome AI for Chip</title><h1>Awesome AI for Chip</h1>'
             '<p>The production documentation has not been published yet.</p>'
             f'<p><a href="https://github.com/{REPOSITORY}">Project repository</a></p></html>\n'
         )
